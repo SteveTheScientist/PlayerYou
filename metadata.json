@@ -1,0 +1,5 @@
+{
+  "name": "Next Player",
+  "description": "A Material You video player and media library application for local files, playlists, and network streams.",
+  "requestFramePermissions": []
+}
