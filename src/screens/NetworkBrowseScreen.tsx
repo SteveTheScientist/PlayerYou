@@ -1,7 +1,12 @@
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { useApp } from '../store/AppContext';
-import { SIMULATED_NETWORK_TREE } from '../data/seedLibrary';
-import { MediaLayoutMode, NetworkFile, Video } from '../types/models';
+import {
+  MediaLayoutMode,
+  NetworkConnection,
+  NetworkFile,
+  NetworkProtocol,
+  Video,
+} from '../types/models';
 import { sortNetworkFiles } from '../utils/sort';
 import { formatDate, formatDuration, formatFileSize, getPlayedPercentage } from '../utils/format';
 import { QuickSettingsDialog } from '../components/ui/QuickSettingsDialog';
@@ -14,12 +19,70 @@ import {
   LayoutGrid,
   List,
   Play,
+  RefreshCw,
   SlidersHorizontal,
 } from 'lucide-react';
 
 interface NetworkBrowseScreenProps {
   connectionId: number;
   initialPath: string;
+}
+
+const VIDEO_EXT_RE = /\.(mp4|m4v|mkv|webm|mov|avi|ts|m3u8|ogg|ogv)$/i;
+
+function buildWebDavUrl(conn: NetworkConnection, subPath: string): string {
+  const scheme = conn.useHttps ? 'https' : 'http';
+  const defaultPort = conn.useHttps ? 443 : 80;
+  const portPart = conn.port && conn.port !== defaultPort ? `:${conn.port}` : '';
+  const basePath = conn.path ? (conn.path.startsWith('/') ? conn.path : `/${conn.path}`) : '';
+  const combined = `${basePath}${subPath}`.replace(/\/+/g, '/');
+  return `${scheme}://${conn.host}${portPart}${combined || '/'}`;
+}
+
+function parseWebDavXml(xmlText: string, requestUrl: string): NetworkFile[] {
+  const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+  const responses = Array.from(doc.getElementsByTagNameNS('*', 'response'));
+  if (responses.length === 0) return [];
+
+  const reqPath = new URL(requestUrl).pathname.replace(/\/+$/, '') || '/';
+  const results: NetworkFile[] = [];
+
+  for (const res of responses) {
+    const hrefEl = res.getElementsByTagNameNS('*', 'href')[0];
+    const href = hrefEl?.textContent?.trim();
+    if (!href) continue;
+
+    let itemUrl: URL;
+    try {
+      itemUrl = new URL(href, requestUrl);
+    } catch {
+      continue;
+    }
+
+    const cleanPath = itemUrl.pathname.replace(/\/+$/, '') || '/';
+    if (cleanPath === reqPath) continue;
+
+    const isCollection = res.getElementsByTagNameNS('*', 'collection').length > 0 || href.endsWith('/');
+    const decodedName = decodeURIComponent(cleanPath.split('/').filter(Boolean).pop() || '');
+    if (!decodedName) continue;
+    if (!isCollection && !VIDEO_EXT_RE.test(decodedName)) continue;
+
+    const sizeEl = res.getElementsByTagNameNS('*', 'getcontentlength')[0];
+    const modEl = res.getElementsByTagNameNS('*', 'getlastmodified')[0];
+    const size = sizeEl?.textContent ? Number.parseInt(sizeEl.textContent, 10) || 0 : 0;
+    const modified = modEl?.textContent ? Date.parse(modEl.textContent) || null : null;
+
+    results.push({
+      name: decodedName,
+      path: cleanPath,
+      isDirectory: isCollection,
+      size,
+      modified,
+      streamUrl: isCollection ? undefined : itemUrl.toString(),
+    });
+  }
+
+  return results;
 }
 
 export const NetworkBrowseScreen: React.FC<NetworkBrowseScreenProps> = ({
@@ -37,24 +100,69 @@ export const NetworkBrowseScreen: React.FC<NetworkBrowseScreenProps> = ({
 
   const [currentPath, setCurrentPath] = useState(initialPath);
   const [quickOpen, setQuickOpen] = useState(false);
+  const [entries, setEntries] = useState<NetworkFile[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const connection = useMemo(
     () => networkConnections.find((c) => c.id === connectionId),
     [networkConnections, connectionId],
   );
 
-  const rawEntries = useMemo<NetworkFile[]>(() => {
-    return SIMULATED_NETWORK_TREE[currentPath] ?? [];
-  }, [currentPath]);
+  const loadDirectory = useCallback(async () => {
+    if (!connection) {
+      setEntries([]);
+      setErrorMsg('Connection not found.');
+      return;
+    }
+
+    if (connection.protocol !== NetworkProtocol.WEBDAV) {
+      setEntries([]);
+      setErrorMsg(
+        `Direct ${connection.protocol} browsing requires raw TCP sockets, which web browsers do not support. Use WebDAV over HTTP/HTTPS or open a direct stream URL.`,
+      );
+      return;
+    }
+
+    setLoading(true);
+    setErrorMsg(null);
+    const url = buildWebDavUrl(connection, currentPath);
+
+    try {
+      const headers: Record<string, string> = { Depth: '1' };
+      if (connection.username || connection.password) {
+        headers.Authorization = `Basic ${btoa(`${connection.username}:${connection.password}`)}`;
+      }
+      const res = await fetch(url, { method: 'PROPFIND', headers });
+      if (!res.ok && res.status !== 207) {
+        throw new Error(`Server returned HTTP ${res.status}`);
+      }
+      const text = await res.text();
+      setEntries(parseWebDavXml(text, url));
+    } catch (err) {
+      setEntries([]);
+      setErrorMsg(
+        err instanceof Error
+          ? `Could not connect to WebDAV server (${err.message}). Verify host reachability and CORS headers.`
+          : 'Could not connect to WebDAV server.',
+      );
+    } finally {
+      setLoading(false);
+    }
+  }, [connection, currentPath]);
+
+  useEffect(() => {
+    loadDirectory();
+  }, [loadDirectory]);
 
   const sortedEntries = useMemo(
     () =>
       sortNetworkFiles(
-        rawEntries,
+        entries,
         appPreferences.networkSortBy,
         appPreferences.networkSortOrder,
       ),
-    [rawEntries, appPreferences.networkSortBy, appPreferences.networkSortOrder],
+    [entries, appPreferences.networkSortBy, appPreferences.networkSortOrder],
   );
 
   const fileEntries = useMemo(
@@ -63,7 +171,7 @@ export const NetworkBrowseScreen: React.FC<NetworkBrowseScreenProps> = ({
   );
 
   const toVideoObject = (entry: NetworkFile, idx: number): Video => {
-    const uri = entry.streamUrl || `stream://${connectionId}${entry.path}`;
+    const uri = entry.streamUrl || '';
     const existing = videos.find((v) => v.uriString === uri);
     if (existing) {
       return { ...existing, isNetwork: true };
@@ -146,6 +254,14 @@ export const NetworkBrowseScreen: React.FC<NetworkBrowseScreenProps> = ({
         <div className="flex items-center gap-1 shrink-0">
           <button
             type="button"
+            onClick={loadDirectory}
+            className="min-w-[44px] min-h-[44px] rounded-full hover:bg-[var(--np-surface-container-highest)] flex items-center justify-center"
+            aria-label="Refresh directory"
+          >
+            <RefreshCw className={`w-5 h-5 ${loading ? 'animate-spin' : ''}`} />
+          </button>
+          <button
+            type="button"
             onClick={() =>
               updateAppPreferences({
                 networkMediaLayoutMode: isGrid ? MediaLayoutMode.LIST : MediaLayoutMode.GRID,
@@ -203,12 +319,29 @@ export const NetworkBrowseScreen: React.FC<NetworkBrowseScreenProps> = ({
             })}
           </div>
 
-          {sortedEntries.length === 0 ? (
+          {loading ? (
+            <div className="py-20 text-center text-sm text-[var(--np-on-surface-variant)]">
+              Connecting to {connection?.host}...
+            </div>
+          ) : errorMsg ? (
+            <div className="py-16 text-center max-w-md mx-auto">
+              <FolderOpen className="w-10 h-10 mx-auto mb-3 text-[var(--np-primary)] opacity-75" />
+              <h2 className="text-base font-semibold">Directory Unavailable</h2>
+              <p className="text-sm text-[var(--np-on-surface-variant)] mt-1.5">{errorMsg}</p>
+              <button
+                type="button"
+                onClick={popRoute}
+                className="mt-5 px-5 py-2 rounded-full text-sm font-medium bg-[var(--np-secondary-container)] text-[var(--np-on-secondary-container)]"
+              >
+                Back to Network
+              </button>
+            </div>
+          ) : sortedEntries.length === 0 ? (
             <div className="py-20 text-center max-w-sm mx-auto">
               <FolderOpen className="w-10 h-10 mx-auto mb-3 text-[var(--np-primary)] opacity-75" />
               <h2 className="text-lg font-semibold">Directory is empty</h2>
               <p className="text-sm text-[var(--np-on-surface-variant)] mt-1">
-                No folders or supported video streams were found in this directory.
+                No folders or supported video files were found in this directory.
               </p>
             </div>
           ) : (

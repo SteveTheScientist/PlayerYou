@@ -16,9 +16,6 @@ import {
 import {
   DEFAULT_APP_PREFERENCES,
   DEFAULT_PLAYER_PREFERENCES,
-  INITIAL_NETWORK_CONNECTIONS,
-  INITIAL_PLAYLISTS,
-  INITIAL_VIDEOS,
 } from '../data/seedLibrary';
 import { parseM3U, toPlaylistItems } from '../utils/m3uParser';
 import { getExtension } from '../utils/format';
@@ -140,25 +137,50 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const [videos, setVideos] = useState<Video[]>(() => {
     const stored = readStorage<Video[] | null>(STORAGE_KEYS.VIDEOS, null);
-    if (!stored) return INITIAL_VIDEOS;
-    const valid = stored.filter((v) => !v.uriString.startsWith('blob:'));
-    const demoThumbMap = new Map(INITIAL_VIDEOS.map((iv) => [iv.uriString, iv.thumbnailUrl]));
-    return valid.map((v) =>
-      demoThumbMap.has(v.uriString) ? { ...v, thumbnailUrl: demoThumbMap.get(v.uriString) } : v,
+    if (!stored) return [];
+    return stored.filter(
+      (v) => !v.uriString.startsWith('blob:') && !v.uriString.startsWith('demo://'),
     );
   });
 
-  const [playlists, setPlaylists] = useState<Playlist[]>(() =>
-    readStorage<Playlist[]>(STORAGE_KEYS.PLAYLISTS, INITIAL_PLAYLISTS),
-  );
+  const [playlists, setPlaylists] = useState<Playlist[]>(() => {
+    const stored = readStorage<Playlist[] | null>(STORAGE_KEYS.PLAYLISTS, null);
+    if (!stored) return [];
+    return stored
+      .filter(
+        (p) =>
+          !(p.id === 101 && p.name === 'Weekend Documentaries') &&
+          !(p.id === 102 && p.name === 'Late Night Aesthetics'),
+      )
+      .map((p) => ({
+        ...p,
+        items: p.items.filter((item) => !item.uri.startsWith('demo://')),
+      }));
+  });
 
-  const [networkConnections, setNetworkConnections] = useState<NetworkConnection[]>(() =>
-    readStorage<NetworkConnection[]>(STORAGE_KEYS.NETWORK, INITIAL_NETWORK_CONNECTIONS),
-  );
+  const [networkConnections, setNetworkConnections] = useState<NetworkConnection[]>(() => {
+    const stored = readStorage<NetworkConnection[] | null>(STORAGE_KEYS.NETWORK, null);
+    if (!stored) return [];
+    return stored.filter(
+      (c) =>
+        !(c.id === 201 && c.name === 'Home NAS') &&
+        !(c.id === 202 && c.name === 'Studio Archive'),
+    );
+  });
 
-  const [searchHistory, setSearchHistory] = useState<string[]>(() =>
-    readStorage<string[]>(STORAGE_KEYS.SEARCH_HISTORY, ['Alpine', 'Tokyo', 'Studio']),
-  );
+  const [searchHistory, setSearchHistory] = useState<string[]>(() => {
+    const stored = readStorage<string[] | null>(STORAGE_KEYS.SEARCH_HISTORY, null);
+    if (!stored) return [];
+    if (
+      stored.length === 3 &&
+      stored[0] === 'Alpine' &&
+      stored[1] === 'Tokyo' &&
+      stored[2] === 'Studio'
+    ) {
+      return [];
+    }
+    return stored;
+  });
 
   const [vaultPin, setVaultPinState] = useState<string | null>(() =>
     readStorage<string | null>(STORAGE_KEYS.VAULT_PIN, null),

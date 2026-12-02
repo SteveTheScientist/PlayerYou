@@ -21,7 +21,6 @@ import {
   Bookmark,
   Check,
   FastForward,
-  Film,
   Gauge,
   Info,
   ListVideo,
@@ -86,7 +85,6 @@ export const VideoPlayerModal: React.FC = () => {
   const subInputRef = useRef<HTMLInputElement>(null);
 
   const currentVideo = playerSession ? playerSession.queue[playerSession.currentIndex] : null;
-  const isDemoStream = currentVideo ? currentVideo.uriString.startsWith('demo://') : false;
 
   const [isPlaying, setIsPlaying] = useState(true);
   const [currentTimeMs, setCurrentTimeMs] = useState(0);
@@ -194,7 +192,7 @@ export const VideoPlayerModal: React.FC = () => {
       markPlaylistItemPlayed(playerSession.playlistId, currentVideo.id);
     }
 
-    if (!currentVideo.uriString.startsWith('demo://') && videoRef.current) {
+    if (videoRef.current) {
       const el = videoRef.current;
       el.currentTime = initialPos / 1000;
       el.playbackRate = playerPreferences.defaultPlaybackSpeed;
@@ -222,7 +220,7 @@ export const VideoPlayerModal: React.FC = () => {
 
     if (loopMode === LoopMode.ONE) {
       setCurrentTimeMs(0);
-      if (!isDemoStream && videoRef.current) {
+      if (videoRef.current) {
         videoRef.current.currentTime = 0;
         videoRef.current.play().catch(() => {});
       }
@@ -257,7 +255,6 @@ export const VideoPlayerModal: React.FC = () => {
     currentVideo,
     durationMs,
     loopMode,
-    isDemoStream,
     shuffled,
     playerPreferences.autoplay,
     recordPlaybackProgress,
@@ -265,41 +262,12 @@ export const VideoPlayerModal: React.FC = () => {
   ]);
 
   useEffect(() => {
-    if (!currentVideo || !isDemoStream || !isPlaying) return;
-    const effectiveSpeed = longPressActive ? playerPreferences.longPressControlsSpeed : speed;
-    let last = performance.now();
-    const timer = window.setInterval(() => {
-      const now = performance.now();
-      const delta = (now - last) * effectiveSpeed;
-      last = now;
-      setCurrentTimeMs((prev) => {
-        const next = prev + delta;
-        if (durationMs > 0 && next >= durationMs) {
-          window.setTimeout(() => handleTrackCompleted(), 0);
-          return durationMs;
-        }
-        return next;
-      });
-    }, 100);
-    return () => window.clearInterval(timer);
-  }, [
-    currentVideo,
-    isDemoStream,
-    isPlaying,
-    speed,
-    longPressActive,
-    playerPreferences.longPressControlsSpeed,
-    durationMs,
-    handleTrackCompleted,
-  ]);
-
-  useEffect(() => {
-    if (!videoRef.current || isDemoStream) return;
+    if (!videoRef.current) return;
     const effectiveSpeed = longPressActive ? playerPreferences.longPressControlsSpeed : speed;
     videoRef.current.playbackRate = effectiveSpeed;
     const boosted = playerPreferences.enableVolumeBoost ? Math.min(1, volume * 1.15) : volume;
     videoRef.current.volume = muted ? 0 : boosted;
-  }, [speed, longPressActive, playerPreferences.longPressControlsSpeed, playerPreferences.enableVolumeBoost, volume, muted, isDemoStream]);
+  }, [speed, longPressActive, playerPreferences.longPressControlsSpeed, playerPreferences.enableVolumeBoost, volume, muted]);
 
   const bumpAutoHide = useCallback(() => {
     if (hideTimerRef.current) window.clearTimeout(hideTimerRef.current);
@@ -320,25 +288,25 @@ export const VideoPlayerModal: React.FC = () => {
     (targetMs: number) => {
       const clamped = Math.max(0, Math.min(durationMs || 0, targetMs));
       setCurrentTimeMs(clamped);
-      if (!isDemoStream && videoRef.current) {
+      if (videoRef.current) {
         videoRef.current.currentTime = clamped / 1000;
       }
       bumpAutoHide();
     },
-    [durationMs, isDemoStream, bumpAutoHide],
+    [durationMs, bumpAutoHide],
   );
 
   const togglePlayPause = useCallback(() => {
     setIsPlaying((prev) => {
       const next = !prev;
-      if (!isDemoStream && videoRef.current) {
+      if (videoRef.current) {
         if (next) videoRef.current.play().catch(() => {});
         else videoRef.current.pause();
       }
       return next;
     });
     bumpAutoHide();
-  }, [isDemoStream, bumpAutoHide]);
+  }, [bumpAutoHide]);
 
   const handleClose = useCallback(() => {
     persistProgress(false);
@@ -364,8 +332,8 @@ export const VideoPlayerModal: React.FC = () => {
   }, []);
 
   const handlePiP = async () => {
-    if (isDemoStream || !videoRef.current || !document.pictureInPictureEnabled) {
-      showToast('Picture-in-Picture is available for local or HTTP video files');
+    if (!videoRef.current || !document.pictureInPictureEnabled) {
+      showToast('Picture-in-Picture is not supported for this stream');
       return;
     }
     try {
@@ -689,43 +657,26 @@ export const VideoPlayerModal: React.FC = () => {
         onPointerMove={handleStagePointerMove}
         onPointerUp={handleStagePointerUp}
       >
-        {isDemoStream ? (
-          <div className="relative w-full h-full flex items-center justify-center overflow-hidden bg-black">
-            {currentVideo.thumbnailUrl ? (
-              <img
-                src={currentVideo.thumbnailUrl}
-                alt={title}
-                referrerPolicy="no-referrer"
-                className={`${scaleClass} transition-transform duration-700 ease-out`}
-                style={{
-                  transform: isPlaying
-                    ? `scale(${1.02 + ((currentTimeMs % 30000) / 30000) * 0.06})`
-                    : 'scale(1.0)',
-                }}
-              />
-            ) : (
-              <Film className="w-20 h-20 text-white/30" />
-            )}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/45 pointer-events-none" />
-          </div>
-        ) : (
-          <video
-            ref={videoRef}
-            src={currentVideo.uriString}
-            className={scaleClass}
-            playsInline
-            onLoadedMetadata={(e) => {
-              const dur = Math.round(e.currentTarget.duration * 1000);
-              if (Number.isFinite(dur) && dur > 0) setDurationMs(dur);
-            }}
-            onTimeUpdate={(e) => {
-              setCurrentTimeMs(Math.round(e.currentTarget.currentTime * 1000));
-            }}
-            onEnded={handleTrackCompleted}
-            onPlay={() => setIsPlaying(true)}
-            onPause={() => setIsPlaying(false)}
-          />
-        )}
+        <video
+          ref={videoRef}
+          src={currentVideo.uriString}
+          className={scaleClass}
+          playsInline
+          onLoadedMetadata={(e) => {
+            const dur = Math.round(e.currentTarget.duration * 1000);
+            if (Number.isFinite(dur) && dur > 0) setDurationMs(dur);
+          }}
+          onTimeUpdate={(e) => {
+            setCurrentTimeMs(Math.round(e.currentTarget.currentTime * 1000));
+          }}
+          onEnded={handleTrackCompleted}
+          onPlay={() => setIsPlaying(true)}
+          onPause={() => setIsPlaying(false)}
+          onError={() => {
+            setIsPlaying(false);
+            showToast('Unable to play this video source');
+          }}
+        />
 
         {activeCueText && (
           <div
@@ -893,16 +844,14 @@ export const VideoPlayerModal: React.FC = () => {
                 <Subtitles className="w-5 h-5" />
               </button>
 
-              {!isDemoStream && (
-                <button
-                  type="button"
-                  onClick={handlePiP}
-                  className={`hidden sm:flex w-10 h-10 rounded-full items-center justify-center ${btnBgClass}`}
-                  aria-label="Picture in picture"
-                >
-                  <PictureInPicture2 className="w-5 h-5" />
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={handlePiP}
+                className={`hidden sm:flex w-10 h-10 rounded-full items-center justify-center ${btnBgClass}`}
+                aria-label="Picture in picture"
+              >
+                <PictureInPicture2 className="w-5 h-5" />
+              </button>
 
               <button
                 type="button"

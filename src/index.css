@@ -69,19 +69,31 @@
   --np-surface-container-highest: #222222;
 }
 
+:root,
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+input,
+button,
+select,
+textarea,
+.font-display,
+.font-mono-tabular {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
 body {
-  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--np-surface-container);
   color: var(--np-on-surface);
   margin: 0;
 }
 
-h1, h2, h3, .font-display {
-  font-family: "Plus Jakarta Sans", "DM Sans", sans-serif;
-}
-
 .font-mono-tabular {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
 }
 
