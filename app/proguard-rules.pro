@@ -49,3 +49,9 @@
 -dontwarn org.ietf.jgss.**
 -dontwarn org.openjsse.**
 -dontwarn java.rmi.UnmarshalException
+
+# Strip verbose and debug log calls in release builds while keeping info, warn, and error logs.
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+}

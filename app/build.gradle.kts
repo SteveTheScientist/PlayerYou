@@ -40,6 +40,7 @@ android {
         getByName("release") {
             isMinifyEnabled = true
             isShrinkResources = true
+            vcsInfo.include = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
@@ -89,7 +90,16 @@ android {
 
     packaging {
         resources {
-            excludes.add("/META-INF/{AL2.0,LGPL2.1}")
+            excludes.add("/META-INF/AL2.0")
+            excludes.add("/META-INF/LGPL2.1")
+            excludes.add("/META-INF/LICENSE*")
+            excludes.add("/META-INF/NOTICE*")
+            excludes.add("/META-INF/DEPENDENCIES")
+            excludes.add("/META-INF/versions/**/previous-compilation-data.bin")
+            excludes.add("/kotlin-tooling-metadata.json")
+            // Coroutines debugger agent metadata is unused at runtime on Android.
+            excludes.add("/DebugProbesKt.bin")
+            excludes.add("/META-INF/DebugProbesKt.bin")
             // Picnic signature data from Bouncy Castle; SSH never negotiates Picnic.
             excludes.add("/org/bouncycastle/pqc/legacy/picnic/**")
         }
