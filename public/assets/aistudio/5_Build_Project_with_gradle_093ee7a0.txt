@@ -1,0 +1,876 @@
+﻿2026-12-04T05:18:43.8347240Z ##[group]Run ./gradlew assembleDebug --max-workers=2 --stacktrace
+2026-12-04T05:18:43.8347771Z [36;1m./gradlew assembleDebug --max-workers=2 --stacktrace[0m
+2026-12-04T05:18:43.8377776Z shell: /usr/bin/bash -e {0}
+2026-12-04T05:18:43.8377966Z env:
+2026-12-04T05:18:43.8378182Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:43.8378674Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:43.8378924Z   MAVEN_ARGS: -ntp
+2026-12-04T05:18:43.8379109Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-04T05:18:43.8379325Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-04T05:18:43.8379523Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-04T05:18:43.8379820Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-04T05:18:43.8380133Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-04T05:18:43.8380356Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-04T05:18:43.8380542Z ##[endgroup]
+2026-12-04T05:18:45.2869812Z Starting a Gradle Daemon (subsequent builds will be faster)
+2026-12-04T05:18:55.4906151Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:55.4911812Z This is a build performance and scalability issue.
+2026-12-04T05:18:55.4912437Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:55.4917529Z Run with --info for a stacktrace.
+2026-12-04T05:18:55.5887080Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:55.5895614Z This is a build performance and scalability issue.
+2026-12-04T05:18:55.5906128Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:55.5906766Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.0891594Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.0893154Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.0893924Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.0894519Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.0895149Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.0895778Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.0896328Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.0896825Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.0897465Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.0898527Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.0899082Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.0899681Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.0900287Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.0900957Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.0901587Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.0902112Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.2884257Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.2933623Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.2934166Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.2934534Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.2934960Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.2935476Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.2935849Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.2936186Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.2936629Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.2937109Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.2937479Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.2937817Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.2939143Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.2959474Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.2990288Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.2991110Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.3878949Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.3888121Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.3888911Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.3889427Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.3889985Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.3890635Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.3891299Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.3891780Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.3892346Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.3893182Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.3893721Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.3894286Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.4920292Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.4935907Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.4938681Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.4941714Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.4942377Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.4943113Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.4943635Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.4944124Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.4944700Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.4945366Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.4945905Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.4946398Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.6889259Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.6905007Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.6935013Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.6980683Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.6988413Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.7013331Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.7043338Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.7079861Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.7886063Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.7913869Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.7925966Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.7926571Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.7953513Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.7981566Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.7985168Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.7985786Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.8893620Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.8923762Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.8924294Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.8924643Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.9885049Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.9885754Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.9886711Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.9887073Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.9887502Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.9887957Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.9888322Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.9888839Z Run with --info for a stacktrace.
+2026-12-04T05:18:56.9889253Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:56.9889715Z This is a build performance and scalability issue.
+2026-12-04T05:18:56.9890099Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:56.9890419Z Run with --info for a stacktrace.
+2026-12-04T05:18:57.0889466Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:18:57.0897393Z This is a build performance and scalability issue.
+2026-12-04T05:18:57.0898256Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:57.0898904Z Run with --info for a stacktrace.
+2026-12-04T05:18:57.0899599Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:18:57.0900191Z This is a build performance and scalability issue.
+2026-12-04T05:18:57.0900680Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:18:57.0901176Z Run with --info for a stacktrace.
+2026-12-04T05:18:57.4934016Z > Task :app:preBuild UP-TO-DATE
+2026-12-04T05:18:57.4994046Z > Task :core:model:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-12-04T05:18:57.4995117Z > Task :app:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:57.5883367Z > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+2026-12-04T05:18:57.6903201Z > Task :app:generateDebugBuildConfig
+2026-12-04T05:18:57.6923728Z > Task :app:generateDebugResources
+2026-12-04T05:18:58.2883259Z 
+2026-12-04T05:18:58.2903794Z > Task :app:prepareLibraryDefinitionsDebug
+2026-12-04T05:18:58.2944314Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:18:58.2947877Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:18:58.3013034Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:18:58.3016226Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:18:58.3043769Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:18:58.3049487Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:18:58.3050904Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:18:58.3052251Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:18:58.3062311Z 
+2026-12-04T05:18:58.3062837Z > Task :core:model:processResources NO-SOURCE
+2026-12-04T05:18:58.3885085Z > Task :app:packageDebugResources
+2026-12-04T05:18:58.3886492Z > Task :core:common:preBuild UP-TO-DATE
+2026-12-04T05:18:58.3887138Z > Task :core:common:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.3887829Z > Task :core:common:processDebugNavigationResources
+2026-12-04T05:18:58.3888255Z > Task :core:data:preBuild UP-TO-DATE
+2026-12-04T05:18:58.3888603Z > Task :core:data:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.3889242Z > Task :core:data:processDebugNavigationResources
+2026-12-04T05:18:58.3889615Z > Task :core:database:preBuild UP-TO-DATE
+2026-12-04T05:18:58.3889966Z > Task :core:database:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.3890364Z > Task :core:database:processDebugNavigationResources
+2026-12-04T05:18:58.3890743Z > Task :core:datastore:preBuild UP-TO-DATE
+2026-12-04T05:18:58.3891111Z > Task :core:datastore:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.3891507Z > Task :core:datastore:processDebugNavigationResources
+2026-12-04T05:18:58.4869216Z > Task :core:domain:preBuild UP-TO-DATE
+2026-12-04T05:18:58.4937438Z > Task :core:domain:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.4953566Z > Task :core:domain:processDebugNavigationResources
+2026-12-04T05:18:58.4982218Z > Task :core:media:preBuild UP-TO-DATE
+2026-12-04T05:18:58.4993251Z > Task :core:media:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5023329Z > Task :core:media:processDebugNavigationResources
+2026-12-04T05:18:58.5023810Z > Task :core:ui:preBuild UP-TO-DATE
+2026-12-04T05:18:58.5024213Z > Task :core:ui:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5024603Z > Task :core:ui:processDebugNavigationResources
+2026-12-04T05:18:58.5025012Z > Task :feature:network:preBuild UP-TO-DATE
+2026-12-04T05:18:58.5025396Z > Task :feature:network:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5025832Z > Task :feature:network:processDebugNavigationResources
+2026-12-04T05:18:58.5026279Z > Task :feature:player:preBuild UP-TO-DATE
+2026-12-04T05:18:58.5026670Z > Task :feature:player:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5027099Z > Task :feature:player:processDebugNavigationResources
+2026-12-04T05:18:58.5027526Z > Task :feature:playlist:preBuild UP-TO-DATE
+2026-12-04T05:18:58.5027922Z > Task :feature:playlist:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5028370Z > Task :feature:playlist:processDebugNavigationResources
+2026-12-04T05:18:58.5028810Z > Task :feature:settings:preBuild UP-TO-DATE
+2026-12-04T05:18:58.5029195Z > Task :feature:settings:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5029647Z > Task :feature:settings:processDebugNavigationResources
+2026-12-04T05:18:58.5030077Z > Task :feature:videopicker:preBuild UP-TO-DATE
+2026-12-04T05:18:58.5030487Z > Task :feature:videopicker:preDebugBuild UP-TO-DATE
+2026-12-04T05:18:58.5030966Z > Task :feature:videopicker:processDebugNavigationResources
+2026-12-04T05:18:58.9876973Z > Task :app:processDebugNavigationResources
+2026-12-04T05:19:00.7869088Z > Task :app:parseDebugLocalResources
+2026-12-04T05:19:00.7869851Z > Task :app:generateDebugRFile
+2026-12-04T05:19:00.8878342Z > Task :core:common:generateDebugResources
+2026-12-04T05:19:00.9933099Z 
+2026-12-04T05:19:00.9993620Z > Task :core:common:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:01.0024178Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:01.0053709Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:01.0064417Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:01.0083683Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:01.0084808Z 
+2026-12-04T05:19:01.0084971Z > Task :core:common:packageDebugResources
+2026-12-04T05:19:01.0868667Z > Task :core:common:parseDebugLocalResources
+2026-12-04T05:19:01.0913527Z > Task :core:common:generateDebugRFile
+2026-12-04T05:19:05.7903028Z 
+2026-12-04T05:19:05.7933520Z > Task :core:common:compileDebugKotlin
+2026-12-04T05:19:05.7935024Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:05.7936342Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:06.2893719Z 
+2026-12-04T05:19:06.2924504Z > Task :core:model:compileKotlin
+2026-12-04T05:19:06.2927504Z > Task :core:model:compileJava NO-SOURCE
+2026-12-04T05:19:06.2935366Z > Task :core:model:classes UP-TO-DATE
+2026-12-04T05:19:06.2960653Z > Task :core:common:javaPreCompileDebug
+2026-12-04T05:19:06.2961293Z > Task :core:common:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:06.3908324Z > Task :core:common:bundleLibCompileToJarDebug
+2026-12-04T05:19:06.3933369Z > Task :core:data:generateDebugResources
+2026-12-04T05:19:06.3963326Z > Task :core:model:jar
+2026-12-04T05:19:06.3973255Z > Task :core:database:generateDebugResources
+2026-12-04T05:19:06.4873348Z 
+2026-12-04T05:19:06.4893738Z > Task :core:database:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:06.4894838Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:06.4895533Z 
+2026-12-04T05:19:06.4895682Z > Task :core:database:packageDebugResources
+2026-12-04T05:19:06.4896066Z > Task :core:database:parseDebugLocalResources
+2026-12-04T05:19:06.4896350Z 
+2026-12-04T05:19:06.4896507Z > Task :core:data:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:06.4897495Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:06.4899035Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:06.4900366Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:06.4901802Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:06.4903462Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:06.4904733Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:06.4905888Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:06.4906948Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:06.5900061Z 
+2026-12-04T05:19:06.5953719Z > Task :core:database:generateDebugRFile
+2026-12-04T05:19:06.5983618Z > Task :core:data:packageDebugResources
+2026-12-04T05:19:06.6013699Z > Task :core:data:parseDebugLocalResources
+2026-12-04T05:19:06.6063556Z > Task :core:data:generateDebugRFile
+2026-12-04T05:19:06.6078045Z > Task :core:datastore:generateDebugResources
+2026-12-04T05:19:06.6873188Z 
+2026-12-04T05:19:06.6923772Z > Task :core:datastore:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:06.6934109Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:06.6935946Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:06.6937629Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:06.6939187Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:06.6940132Z 
+2026-12-04T05:19:06.6940414Z > Task :core:datastore:packageDebugResources
+2026-12-04T05:19:06.6940906Z > Task :core:datastore:parseDebugLocalResources
+2026-12-04T05:19:06.6941381Z > Task :core:datastore:generateDebugRFile
+2026-12-04T05:19:08.4873692Z 
+2026-12-04T05:19:08.4883700Z > Task :core:datastore:compileDebugKotlin
+2026-12-04T05:19:08.4914323Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:08.4940257Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:08.4952954Z 
+2026-12-04T05:19:08.4963086Z > Task :core:database:javaPreCompileDebug
+2026-12-04T05:19:08.4993021Z > Task :core:datastore:javaPreCompileDebug
+2026-12-04T05:19:08.5023129Z > Task :core:datastore:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:08.5025844Z > Task :core:datastore:bundleLibCompileToJarDebug
+2026-12-04T05:19:08.5026237Z > Task :core:media:generateDebugResources
+2026-12-04T05:19:08.7903175Z 
+2026-12-04T05:19:08.7904328Z > Task :core:media:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:08.7934246Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:08.7963931Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:08.7983656Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:08.7993777Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:08.8023806Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:08.8053661Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:08.8083954Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:08.8090375Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:08.8091037Z 
+2026-12-04T05:19:08.8091337Z > Task :core:media:packageDebugResources
+2026-12-04T05:19:08.8091875Z > Task :core:media:parseDebugLocalResources
+2026-12-04T05:19:08.8092364Z > Task :core:media:generateDebugRFile
+2026-12-04T05:19:08.8092947Z > Task :core:media:javaPreCompileDebug
+2026-12-04T05:19:08.8093442Z > Task :core:data:javaPreCompileDebug
+2026-12-04T05:19:08.8093912Z > Task :core:ui:generateDebugResources
+2026-12-04T05:19:08.8897086Z 
+2026-12-04T05:19:08.8914490Z > Task :core:ui:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:08.8915966Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:08.8918116Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:08.8919819Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:08.8921464Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:09.3903270Z 
+2026-12-04T05:19:09.3943788Z > Task :core:ui:packageDebugResources
+2026-12-04T05:19:09.3963175Z > Task :core:ui:parseDebugLocalResources
+2026-12-04T05:19:09.4880482Z > Task :core:ui:generateDebugRFile
+2026-12-04T05:19:17.0903987Z > Task :core:database:kspDebugKotlin
+2026-12-04T05:19:17.1868020Z > Task :core:ui:compileDebugKotlin
+2026-12-04T05:19:17.1923698Z > Task :core:ui:javaPreCompileDebug
+2026-12-04T05:19:17.1953649Z > Task :core:ui:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:17.2891743Z > Task :core:ui:bundleLibCompileToJarDebug
+2026-12-04T05:19:17.2953710Z > Task :feature:network:generateDebugResources
+2026-12-04T05:19:17.4895396Z 
+2026-12-04T05:19:17.4923870Z > Task :feature:network:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:17.4982462Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:17.4984431Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:17.5074706Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:17.5144328Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:17.5164231Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:17.5221209Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:17.5254102Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:17.5281443Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:17.5948646Z 
+2026-12-04T05:19:17.6036507Z > Task :feature:network:packageDebugResources
+2026-12-04T05:19:17.6093882Z > Task :feature:network:parseDebugLocalResources
+2026-12-04T05:19:17.6153418Z > Task :feature:network:generateDebugRFile
+2026-12-04T05:19:17.6183308Z > Task :feature:network:javaPreCompileDebug
+2026-12-04T05:19:17.6213237Z > Task :core:domain:generateDebugResources
+2026-12-04T05:19:17.9947385Z 
+2026-12-04T05:19:17.9986776Z > Task :core:domain:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:18.0023506Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:18.0077374Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:18.0087227Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:18.0144683Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:18.0163722Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:18.0164986Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:18.0166174Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:18.0167291Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:18.0192888Z 
+2026-12-04T05:19:18.0223689Z > Task :core:domain:packageDebugResources
+2026-12-04T05:19:18.0893749Z > Task :core:domain:parseDebugLocalResources
+2026-12-04T05:19:18.0933533Z > Task :core:domain:generateDebugRFile
+2026-12-04T05:19:18.1894296Z > Task :core:domain:javaPreCompileDebug
+2026-12-04T05:19:18.6903977Z > Task :feature:player:dataBindingMergeDependencyArtifactsDebug
+2026-12-04T05:19:18.6923415Z > Task :feature:player:generateDebugResources
+2026-12-04T05:19:18.9873076Z 
+2026-12-04T05:19:18.9903925Z > Task :feature:player:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:18.9934195Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:18.9964177Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:18.9993692Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:19.0023826Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:19.0053802Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:19.0083617Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:19.0113735Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:19.0173878Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:19.0202971Z 
+2026-12-04T05:19:19.0223044Z > Task :feature:player:packageDebugResources
+2026-12-04T05:19:19.0904636Z > Task :feature:player:parseDebugLocalResources
+2026-12-04T05:19:19.4874703Z > Task :feature:player:dataBindingGenBaseClassesDebug
+2026-12-04T05:19:19.4883256Z > Task :feature:player:generateDebugRFile
+2026-12-04T05:19:19.4913288Z > Task :feature:player:javaPreCompileDebug
+2026-12-04T05:19:19.4943076Z > Task :feature:playlist:generateDebugResources
+2026-12-04T05:19:19.7914221Z 
+2026-12-04T05:19:19.7923918Z > Task :feature:playlist:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:19.7964518Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:19.7983998Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:19.7988496Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:19.7995357Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:19.7997101Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:19.7998497Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:19.7999838Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:19.8001480Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:19.8002111Z 
+2026-12-04T05:19:19.8002380Z > Task :feature:playlist:packageDebugResources
+2026-12-04T05:19:19.8894046Z > Task :feature:playlist:parseDebugLocalResources
+2026-12-04T05:19:19.8913692Z > Task :feature:playlist:generateDebugRFile
+2026-12-04T05:19:19.8939558Z > Task :feature:playlist:javaPreCompileDebug
+2026-12-04T05:19:19.9023719Z > Task :feature:settings:generateDebugResources
+2026-12-04T05:19:20.0889257Z 
+2026-12-04T05:19:20.0918466Z > Task :feature:settings:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:20.0964353Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:20.1035115Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:20.1066415Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:20.1090943Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:20.1133794Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:20.1135342Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:20.1163774Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:20.1187155Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:20.1940615Z 
+2026-12-04T05:19:20.1973720Z > Task :feature:settings:packageDebugResources
+2026-12-04T05:19:20.2003411Z > Task :feature:settings:parseDebugLocalResources
+2026-12-04T05:19:20.2873787Z > Task :feature:settings:generateDebugRFile
+2026-12-04T05:19:20.2923339Z > Task :feature:settings:javaPreCompileDebug
+2026-12-04T05:19:20.2953365Z > Task :feature:videopicker:generateDebugResources
+2026-12-04T05:19:20.7883058Z 
+2026-12-04T05:19:20.7913789Z > Task :feature:videopicker:prepareLibraryDefinitionsDebug
+2026-12-04T05:19:20.7944369Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:19:20.8034198Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:19:20.8046903Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:19:20.8083945Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:19:20.8103882Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:19:20.8105693Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:19:20.8106905Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:19:20.8108052Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:19:20.8108583Z 
+2026-12-04T05:19:20.8108755Z > Task :feature:videopicker:packageDebugResources
+2026-12-04T05:19:20.8893779Z > Task :feature:videopicker:parseDebugLocalResources
+2026-12-04T05:19:20.8941693Z > Task :feature:videopicker:generateDebugRFile
+2026-12-04T05:19:20.9013630Z > Task :feature:videopicker:javaPreCompileDebug
+2026-12-04T05:19:20.9073636Z > Task :app:javaPreCompileDebug
+2026-12-04T05:19:20.9074162Z > Task :app:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:20.9148527Z > Task :core:common:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:20.9893922Z > Task :core:common:mergeDebugAssets
+2026-12-04T05:19:20.9916805Z > Task :core:data:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:20.9953879Z > Task :core:data:mergeDebugAssets
+2026-12-04T05:19:20.9973692Z > Task :core:database:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0013828Z > Task :core:database:mergeDebugAssets
+2026-12-04T05:19:21.0073617Z > Task :core:datastore:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0103464Z > Task :core:datastore:mergeDebugAssets
+2026-12-04T05:19:21.0163751Z > Task :core:domain:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0217373Z > Task :core:domain:mergeDebugAssets
+2026-12-04T05:19:21.0252527Z > Task :core:media:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0274091Z > Task :core:media:mergeDebugAssets
+2026-12-04T05:19:21.0275002Z > Task :core:ui:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0275796Z > Task :core:ui:mergeDebugAssets
+2026-12-04T05:19:21.0276291Z > Task :feature:network:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0276796Z > Task :feature:network:mergeDebugAssets
+2026-12-04T05:19:21.0277310Z > Task :feature:player:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0884419Z > Task :feature:player:mergeDebugAssets
+2026-12-04T05:19:21.0894086Z > Task :feature:playlist:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0923761Z > Task :feature:playlist:mergeDebugAssets
+2026-12-04T05:19:21.0953558Z > Task :feature:settings:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0954426Z > Task :feature:settings:mergeDebugAssets
+2026-12-04T05:19:21.0983561Z > Task :feature:videopicker:generateDebugAssets UP-TO-DATE
+2026-12-04T05:19:21.0993422Z > Task :feature:videopicker:mergeDebugAssets
+2026-12-04T05:19:21.4874332Z > Task :app:mergeDebugAssets
+2026-12-04T05:19:21.5872131Z > Task :app:compressDebugAssets
+2026-12-04T05:19:22.3873573Z 
+2026-12-04T05:19:22.3893920Z > Task :core:database:compileDebugKotlin
+2026-12-04T05:19:22.3924477Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:22.3926080Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:22.5873685Z 
+2026-12-04T05:19:22.5893866Z > Task :core:database:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:22.5905291Z > Task :core:database:bundleLibCompileToJarDebug
+2026-12-04T05:19:24.5893942Z > Task :app:generateDebugGlobalSynthetics
+2026-12-04T05:19:24.6903986Z > Task :core:common:compressDebugJavaRes
+2026-12-04T05:19:24.7893820Z > Task :core:database:compressDebugJavaRes
+2026-12-04T05:19:24.7963463Z > Task :core:datastore:compressDebugJavaRes
+2026-12-04T05:19:24.7993298Z > Task :core:ui:compressDebugJavaRes
+2026-12-04T05:19:25.3915490Z > Task :app:checkDebugDuplicateClasses
+2026-12-04T05:19:25.3924675Z > Task :app:desugarDebugFileDependencies
+2026-12-04T05:19:30.0893236Z 
+2026-12-04T05:19:30.0953831Z > Task :core:media:compileDebugKotlin
+2026-12-04T05:19:30.0994776Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:30.1013776Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:30.3883240Z 
+2026-12-04T05:19:30.3923585Z > Task :core:media:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:30.3933476Z > Task :core:media:bundleLibCompileToJarDebug
+2026-12-04T05:19:33.1893242Z 
+2026-12-04T05:19:33.1923700Z > Task :core:data:compileDebugKotlin
+2026-12-04T05:19:33.1925307Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:33.1954022Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:33.3867151Z 
+2026-12-04T05:19:33.3891816Z > Task :core:data:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:33.3897441Z > Task :core:data:bundleLibCompileToJarDebug
+2026-12-04T05:19:40.7893087Z 
+2026-12-04T05:19:40.7913617Z > Task :feature:network:compileDebugKotlin
+2026-12-04T05:19:40.7984942Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:40.8013836Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:40.9903068Z 
+2026-12-04T05:19:41.0004417Z > Task :app:mergeExtDexDebug
+2026-12-04T05:19:41.1896601Z > Task :feature:network:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:41.1954389Z > Task :feature:network:bundleLibCompileToJarDebug
+2026-12-04T05:19:41.2044029Z > Task :core:data:compressDebugJavaRes
+2026-12-04T05:19:41.2073661Z > Task :core:media:compressDebugJavaRes
+2026-12-04T05:19:41.2183728Z > Task :feature:network:compressDebugJavaRes
+2026-12-04T05:19:41.4907659Z > Task :feature:network:bundleLibRuntimeToDirDebug
+2026-12-04T05:19:43.0933348Z 
+2026-12-04T05:19:43.0953918Z > Task :core:domain:compileDebugKotlin
+2026-12-04T05:19:43.1015087Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:43.1044190Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:43.3875026Z 
+2026-12-04T05:19:43.3893996Z > Task :core:domain:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:43.3923594Z > Task :core:domain:bundleLibCompileToJarDebug
+2026-12-04T05:19:49.3903254Z 
+2026-12-04T05:19:49.3907232Z > Task :feature:playlist:compileDebugKotlin
+2026-12-04T05:19:49.3908760Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:49.3909970Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:49.5873770Z 
+2026-12-04T05:19:49.5883878Z > Task :feature:playlist:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:49.5913787Z > Task :feature:playlist:bundleLibCompileToJarDebug
+2026-12-04T05:19:54.6875782Z 
+2026-12-04T05:19:54.6954351Z > Task :feature:settings:compileDebugKotlin
+2026-12-04T05:19:54.7014722Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:54.7074250Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:55.0903457Z 
+2026-12-04T05:19:55.0933904Z > Task :feature:settings:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:55.1873948Z > Task :feature:settings:bundleLibCompileToJarDebug
+2026-12-04T05:19:55.4893099Z 
+2026-12-04T05:19:55.4923682Z > Task :feature:player:compileDebugKotlin
+2026-12-04T05:19:55.4934440Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:19:55.4983809Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:19:55.4994186Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/PlayerContentFrame.kt:48:10 'fun Modifier.resizeWithContentScale(contentScale: ContentScale, sourceSizeDp: Size?, density: Density = ...): Modifier' is deprecated. Use the overload that takes aspectRatio instead.
+2026-12-04T05:19:55.4996121Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/PlayerContentFrame.kt:51:46 'val videoSizeDp: Size?' is deprecated. Use videoAspectRatio instead.
+2026-12-04T05:19:55.4997805Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/service/ApiMediaSourceFactory.kt:80:18 'static fun inferContentType(p0: Uri, p1: String?): Int' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.4999548Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/service/BackgroundPlayback.kt:59:48 'fun toBundleIncludeLocalConfiguration(): Bundle' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5001162Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/service/PlayerService.kt:452:66 Unnecessary safe call on a non-null receiver of type 'MediaItem'.
+2026-12-04T05:19:55.5002802Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/service/PlayerService.kt:462:49 Unnecessary safe call on a non-null receiver of type 'MediaItem'.
+2026-12-04T05:19:55.5004377Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/service/PlayerService.kt:910:69 'static fun fromBundle(p0: Bundle): MediaItem' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5006098Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/service/PlayerService.kt:1071:17 'fun setCustomLayout(p0: (Mutable)List<CommandButton>): MediaSession.Builder' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5007803Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:118:17 'fun setStyle(p0: CaptionStyleCompat): Unit' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5009367Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:139:26 'fun setStyle(p0: CaptionStyleCompat): Unit' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5011286Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:219:4 'class CaptionStyleCompat : Any' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5012900Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:225:9 'class CaptionStyleCompat : Any' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5014915Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:225:28 'static fun createFromCaptionStyle(p0: CaptioningManager.CaptionStyle): CaptionStyleCompat' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5016750Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:227:9 'constructor(p0: Int, p1: Int, p2: Int, p3: Int, p4: Int, p5: Typeface?): CaptionStyleCompat' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5018366Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:232:13 'class CaptionStyleCompat : Any' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5019864Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:232:32 'static field EDGE_TYPE_DROP_SHADOW: Int' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.5114939Z w: file:///home/runner/work/PlayerYou/PlayerYou/feature/player/src/main/java/dev/anilbeesetti/nextplayer/feature/player/ui/SubtitleView.kt:241:12 'constructor(p0: Int, p1: Int, p2: Int, p3: Int, p4: Int, p5: Typeface?): CaptionStyleCompat' is deprecated. Deprecated in Java.
+2026-12-04T05:19:55.7893428Z 
+2026-12-04T05:19:55.7935544Z > Task :feature:player:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:19:55.8900740Z > Task :feature:player:bundleLibCompileToJarDebug
+2026-12-04T05:19:55.8923830Z > Task :core:domain:compressDebugJavaRes
+2026-12-04T05:19:55.8933330Z > Task :feature:player:compressDebugJavaRes
+2026-12-04T05:19:55.8953600Z > Task :feature:playlist:compressDebugJavaRes
+2026-12-04T05:19:55.9870866Z > Task :feature:settings:compressDebugJavaRes
+2026-12-04T05:19:56.0909448Z > Task :feature:playlist:bundleLibRuntimeToDirDebug
+2026-12-04T05:19:58.0878078Z > Task :feature:player:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:03.7873253Z 
+2026-12-04T05:20:03.7948701Z > Task :feature:videopicker:compileDebugKotlin
+2026-12-04T05:20:03.7974312Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:20:03.8003452Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:20:03.9873328Z 
+2026-12-04T05:20:03.9893686Z > Task :feature:videopicker:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:20:03.9933494Z > Task :feature:settings:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:03.9957616Z > Task :feature:videopicker:compressDebugJavaRes
+2026-12-04T05:20:04.0868282Z > Task :feature:videopicker:bundleLibCompileToJarDebug
+2026-12-04T05:20:04.0893909Z > Task :feature:videopicker:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:05.9873092Z 
+2026-12-04T05:20:05.9895681Z > Task :app:compileDebugKotlin
+2026-12-04T05:20:05.9963875Z [Koin] Auto-enabling strictSafety on :app (detected startKoin / @KoinApplication / koinApplication).
+2026-12-04T05:20:09.8893402Z 
+2026-12-04T05:20:09.8923636Z > Task :core:domain:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:10.2869891Z > Task :core:data:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:11.2867120Z > Task :core:media:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:11.6903044Z 
+2026-12-04T05:20:11.6933872Z > Task :app:compileDebugKotlin
+2026-12-04T05:20:11.6936525Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:20:11.6964697Z w: [Koin][KOIN-W008] Graph not verified at compile time for NextPlayerApplication (startKoin): the definitions of dev.anilbeesetti.nextplayer.core.database.DatabaseModule are not visible on this classpath (missing hints, or a module class off the classpath). Compile-time dependency checks are skipped for this entry point. Rebuild that module with this Koin compiler plugin version, or add it as a direct dependency.
+2026-12-04T05:20:11.6993628Z w: [Koin] → Fix with AI: set up Kotzilla MCP at https://kotzilla.io/koin-mcp
+2026-12-04T05:20:11.7023886Z w: file:///home/runner/work/PlayerYou/PlayerYou/app/src/main/java/dev/anilbeesetti/nextplayer/crash/CrashActivity.kt:131:55 'val nativeClipboard: ClipboardManager' is deprecated. Use platform-specific extension to get platform reference.
+2026-12-04T05:20:12.2883310Z 
+2026-12-04T05:20:12.2893776Z > Task :core:ui:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:13.0886327Z > Task :core:datastore:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:13.1873966Z > Task :core:common:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:13.7883920Z > Task :core:database:bundleLibRuntimeToDirDebug
+2026-12-04T05:20:13.8869180Z > Task :app:compileDebugJavaWithJavac
+2026-12-04T05:20:13.8872513Z > Task :app:compressDebugJavaRes
+2026-12-04T05:20:14.0874271Z > Task :app:mergeDebugJavaResource
+2026-12-04T05:20:14.1867194Z > Task :core:common:writeDebugAarMetadata
+2026-12-04T05:20:14.1893824Z > Task :core:data:writeDebugAarMetadata
+2026-12-04T05:20:14.1923782Z > Task :core:database:writeDebugAarMetadata
+2026-12-04T05:20:14.1950972Z > Task :core:datastore:writeDebugAarMetadata
+2026-12-04T05:20:14.1962896Z > Task :core:domain:writeDebugAarMetadata
+2026-12-04T05:20:14.3883796Z > Task :core:media:writeDebugAarMetadata
+2026-12-04T05:20:14.5873197Z > Task :core:ui:writeDebugAarMetadata
+2026-12-04T05:20:14.5886889Z > Task :feature:network:writeDebugAarMetadata
+2026-12-04T05:20:14.6868635Z > Task :feature:player:writeDebugAarMetadata
+2026-12-04T05:20:14.6923592Z > Task :feature:playlist:writeDebugAarMetadata
+2026-12-04T05:20:14.6953772Z > Task :feature:settings:writeDebugAarMetadata
+2026-12-04T05:20:14.7003713Z > Task :feature:videopicker:writeDebugAarMetadata
+2026-12-04T05:20:14.7031934Z > Task :app:mergeLibDexDebug
+2026-12-04T05:20:14.7032408Z > Task :core:common:extractDeepLinksDebug
+2026-12-04T05:20:14.7873906Z > Task :app:checkDebugAarMetadata
+2026-12-04T05:20:14.7893457Z > Task :app:mapDebugSourceSetPaths
+2026-12-04T05:20:14.7933937Z > Task :app:compileDebugNavigationResources
+2026-12-04T05:20:14.7955909Z > Task :core:common:processDebugManifest
+2026-12-04T05:20:14.8875072Z > Task :core:data:extractDeepLinksDebug
+2026-12-04T05:20:14.8923841Z > Task :core:data:processDebugManifest
+2026-12-04T05:20:14.8963800Z > Task :core:database:extractDeepLinksDebug
+2026-12-04T05:20:14.9883734Z > Task :core:database:processDebugManifest
+2026-12-04T05:20:14.9913789Z > Task :core:datastore:extractDeepLinksDebug
+2026-12-04T05:20:14.9933500Z > Task :core:datastore:processDebugManifest
+2026-12-04T05:20:14.9963308Z > Task :core:domain:extractDeepLinksDebug
+2026-12-04T05:20:14.9976097Z > Task :core:domain:processDebugManifest
+2026-12-04T05:20:15.0003485Z > Task :core:media:extractDeepLinksDebug
+2026-12-04T05:20:15.0008777Z > Task :core:media:processDebugManifest
+2026-12-04T05:20:15.0873444Z > Task :core:ui:extractDeepLinksDebug
+2026-12-04T05:20:15.0963865Z > Task :core:ui:processDebugManifest
+2026-12-04T05:20:15.1003638Z > Task :feature:network:extractDeepLinksDebug
+2026-12-04T05:20:15.1053996Z > Task :feature:network:processDebugManifest
+2026-12-04T05:20:15.1054879Z > Task :feature:player:extractDeepLinksDebug
+2026-12-04T05:20:15.3904123Z > Task :feature:player:processDebugManifest
+2026-12-04T05:20:15.3933933Z > Task :feature:playlist:extractDeepLinksDebug
+2026-12-04T05:20:15.3935229Z > Task :feature:playlist:processDebugManifest
+2026-12-04T05:20:15.3963516Z > Task :feature:settings:extractDeepLinksDebug
+2026-12-04T05:20:15.3993469Z > Task :feature:settings:processDebugManifest
+2026-12-04T05:20:15.3994147Z > Task :feature:videopicker:extractDeepLinksDebug
+2026-12-04T05:20:15.4874523Z > Task :feature:videopicker:processDebugManifest
+2026-12-04T05:20:15.4893556Z > Task :core:common:mapDebugSourceSetPaths
+2026-12-04T05:20:15.5924096Z > Task :core:common:compileDebugLibraryResources
+2026-12-04T05:20:15.5942166Z > Task :core:data:mapDebugSourceSetPaths
+2026-12-04T05:20:15.5993746Z > Task :core:data:compileDebugLibraryResources
+2026-12-04T05:20:15.6875632Z > Task :core:database:mapDebugSourceSetPaths
+2026-12-04T05:20:15.6903710Z > Task :core:database:compileDebugLibraryResources
+2026-12-04T05:20:15.6911005Z > Task :core:datastore:mapDebugSourceSetPaths
+2026-12-04T05:20:15.6943962Z > Task :core:datastore:compileDebugLibraryResources
+2026-12-04T05:20:15.6963275Z > Task :core:domain:mapDebugSourceSetPaths
+2026-12-04T05:20:15.6969909Z > Task :core:domain:compileDebugLibraryResources
+2026-12-04T05:20:15.6970420Z > Task :core:media:mapDebugSourceSetPaths
+2026-12-04T05:20:15.7894081Z > Task :core:media:compileDebugLibraryResources
+2026-12-04T05:20:15.7924037Z > Task :core:ui:mapDebugSourceSetPaths
+2026-12-04T05:20:15.8868746Z > Task :core:ui:compileDebugLibraryResources
+2026-12-04T05:20:15.8894468Z > Task :feature:network:mapDebugSourceSetPaths
+2026-12-04T05:20:15.8924232Z > Task :feature:network:compileDebugLibraryResources
+2026-12-04T05:20:15.8953935Z > Task :feature:player:mapDebugSourceSetPaths
+2026-12-04T05:20:15.8983707Z > Task :feature:player:compileDebugLibraryResources
+2026-12-04T05:20:15.8984290Z > Task :feature:playlist:mapDebugSourceSetPaths
+2026-12-04T05:20:15.8985210Z > Task :feature:playlist:compileDebugLibraryResources
+2026-12-04T05:20:15.8985782Z > Task :feature:settings:mapDebugSourceSetPaths
+2026-12-04T05:20:15.9114173Z > Task :feature:settings:compileDebugLibraryResources
+2026-12-04T05:20:15.9115159Z > Task :feature:videopicker:mapDebugSourceSetPaths
+2026-12-04T05:20:15.9874554Z > Task :feature:videopicker:compileDebugLibraryResources
+2026-12-04T05:20:15.9893200Z > Task :core:common:mergeDebugJniLibFolders
+2026-12-04T05:20:15.9913164Z > Task :core:common:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:15.9933738Z > Task :core:common:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:15.9963735Z > Task :core:data:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0003270Z > Task :core:data:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0013074Z > Task :core:data:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0034166Z > Task :core:database:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0034599Z > Task :core:database:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0035002Z > Task :core:database:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0035387Z > Task :core:datastore:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0035774Z > Task :core:datastore:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0036229Z > Task :core:datastore:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0036601Z > Task :core:domain:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0036980Z > Task :core:domain:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0037367Z > Task :core:domain:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0037734Z > Task :core:media:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0038119Z > Task :core:media:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0038509Z > Task :core:media:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0038878Z > Task :core:ui:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0039228Z > Task :core:ui:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0039590Z > Task :core:ui:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0039964Z > Task :feature:network:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0040375Z > Task :feature:network:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0040787Z > Task :feature:network:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0884690Z > Task :feature:player:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0905899Z > Task :feature:player:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0926878Z > Task :feature:player:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0927586Z > Task :feature:playlist:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0928245Z > Task :feature:playlist:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0930491Z > Task :feature:playlist:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0932206Z > Task :feature:settings:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0932956Z > Task :feature:settings:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0933617Z > Task :feature:settings:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0934246Z > Task :feature:videopicker:mergeDebugJniLibFolders
+2026-12-04T05:20:16.0934891Z > Task :feature:videopicker:mergeDebugNativeLibs NO-SOURCE
+2026-12-04T05:20:16.0935675Z > Task :feature:videopicker:copyDebugJniLibsProjectOnly
+2026-12-04T05:20:16.0936297Z > Task :core:common:checkDebugAarMetadata
+2026-12-04T05:20:16.0936890Z > Task :core:common:stripDebugDebugSymbols NO-SOURCE
+2026-12-04T05:20:16.0937522Z > Task :core:common:copyDebugJniLibsProjectAndLocalJars
+2026-12-04T05:20:16.1872001Z > Task :core:common:extractDebugAnnotations
+2026-12-04T05:20:16.1894756Z > Task :core:common:extractDeepLinksForAarDebug
+2026-12-04T05:20:16.1923653Z > Task :core:common:mergeDebugGeneratedProguardFiles
+2026-12-04T05:20:16.1935352Z > Task :core:common:mergeDebugConsumerProguardFiles
+2026-12-04T05:20:16.1954454Z > Task :core:common:prepareDebugArtProfile
+2026-12-04T05:20:16.2883970Z > Task :core:common:prepareLintJarForPublish
+2026-12-04T05:20:16.2890575Z > Task :core:common:mergeDebugJavaResource
+2026-12-04T05:20:16.2890969Z > Task :core:common:syncDebugLibJars
+2026-12-04T05:20:16.2891287Z > Task :core:common:bundleDebugAar
+2026-12-04T05:20:16.2891596Z > Task :core:common:assembleDebug
+2026-12-04T05:20:16.3868185Z > Task :core:data:checkDebugAarMetadata
+2026-12-04T05:20:16.3869137Z > Task :core:data:stripDebugDebugSymbols NO-SOURCE
+2026-12-04T05:20:16.3869836Z > Task :core:data:copyDebugJniLibsProjectAndLocalJars
+2026-12-04T05:20:16.3870365Z > Task :core:data:extractDebugAnnotations
+2026-12-04T05:20:16.3870881Z > Task :core:data:extractDeepLinksForAarDebug
+2026-12-04T05:20:16.3871421Z > Task :core:data:mergeDebugGeneratedProguardFiles
+2026-12-04T05:20:16.3871984Z > Task :core:data:mergeDebugConsumerProguardFiles
+2026-12-04T05:20:16.3872509Z > Task :core:data:prepareDebugArtProfile
+2026-12-04T05:20:16.3873148Z > Task :core:data:prepareLintJarForPublish
+2026-12-04T05:20:16.3873628Z > Task :core:data:mergeDebugJavaResource
+2026-12-04T05:20:16.4867469Z > Task :core:data:syncDebugLibJars
+2026-12-04T05:20:16.5874007Z > Task :core:data:bundleDebugAar
+2026-12-04T05:20:16.5921334Z > Task :core:data:assembleDebug
+2026-12-04T05:20:16.5933723Z > Task :core:database:checkDebugAarMetadata
+2026-12-04T05:20:16.5968700Z > Task :core:database:stripDebugDebugSymbols NO-SOURCE
+2026-12-04T05:20:16.6013614Z > Task :core:database:copyDebugJniLibsProjectAndLocalJars
+2026-12-04T05:20:16.6023499Z > Task :core:database:extractDebugAnnotations
+2026-12-04T05:20:16.6053462Z > Task :core:database:extractDeepLinksForAarDebug
+2026-12-04T05:20:16.6083402Z > Task :core:database:mergeDebugGeneratedProguardFiles
+2026-12-04T05:20:16.6084065Z > Task :core:database:mergeDebugConsumerProguardFiles
+2026-12-04T05:20:16.6113445Z > Task :core:database:prepareDebugArtProfile
+2026-12-04T05:20:16.6143547Z > Task :core:database:prepareLintJarForPublish
+2026-12-04T05:20:16.6153253Z > Task :core:database:mergeDebugJavaResource
+2026-12-04T05:20:16.6889235Z > Task :core:database:syncDebugLibJars
+2026-12-04T05:20:16.6912159Z > Task :core:database:bundleDebugAar
+2026-12-04T05:20:16.6939129Z > Task :core:database:assembleDebug
+2026-12-04T05:20:16.6953800Z > Task :core:datastore:checkDebugAarMetadata
+2026-12-04T05:20:16.6969916Z > Task :core:datastore:stripDebugDebugSymbols NO-SOURCE
+2026-12-04T05:20:16.6993418Z > Task :core:datastore:copyDebugJniLibsProjectAndLocalJars
+2026-12-04T05:20:16.6994345Z > Task :core:datastore:extractDebugAnnotations
+2026-12-04T05:20:16.7023286Z > Task :core:datastore:extractDeepLinksForAarDebug
+2026-12-04T05:20:16.7036946Z > Task :core:datastore:mergeDebugGeneratedProguardFiles
+2026-12-04T05:20:16.7073288Z > Task :core:datastore:mergeDebugConsumerProguardFiles
+2026-12-04T05:20:16.7108990Z > Task :core:datastore:prepareDebugArtProfile
+2026-12-04T05:20:16.7131265Z > Task :core:datastore:prepareLintJarForPublish
+2026-12-04T05:20:16.7153341Z > Task :core:datastore:mergeDebugJavaResource
+2026-12-04T05:20:16.7183730Z > Task :core:datastore:syncDebugLibJars
+2026-12-04T05:20:16.7205195Z > Task :core:datastore:bundleDebugAar
+2026-12-04T05:20:16.7871363Z > Task :core:datastore:assembleDebug
+2026-12-04T05:20:16.7906435Z > Task :core:domain:checkDebugAarMetadata
+2026-12-04T05:20:16.7906777Z > Task :core:domain:stripDebugDebugSymbols NO-SOURCE
+2026-12-04T05:20:16.7907080Z > Task :core:domain:copyDebugJniLibsProjectAndLocalJars
+2026-12-04T05:20:16.7956756Z > Task :core:domain:extractDebugAnnotations
+2026-12-04T05:20:16.7957420Z > Task :core:domain:extractDeepLinksForAarDebug
+2026-12-04T05:20:16.7957980Z > Task :core:domain:mergeDebugGeneratedProguardFiles
+2026-12-04T05:20:16.7958834Z > Task :core:domain:mergeDebugConsumerProguardFiles
+2026-12-04T05:20:16.7959352Z > Task :core:domain:prepareDebugArtProfile
+2026-12-04T05:20:16.7959909Z > Task :core:domain:prepareLintJarForPublish
+2026-12-04T05:20:16.7960393Z > Task :core:domain:mergeDebugJavaResource
+2026-12-04T05:20:16.7960881Z > Task :core:domain:syncDebugLibJars
+2026-12-04T05:20:16.7961337Z > Task :core:domain:bundleDebugAar
+2026-12-04T05:20:16.7961789Z > Task :core:domain:assembleDebug
+2026-12-04T05:20:16.8883921Z > Task :core:media:checkDebugAarMetadata
+2026-12-04T05:20:16.8903575Z > Task :app:createDebugCompatibleScreenManifests
+2026-12-04T05:20:16.8923891Z > Task :app:extractDeepLinksDebug
+2026-12-04T05:20:17.3895174Z > Task :app:processDebugMainManifest
+2026-12-04T05:20:17.4874000Z > Task :app:processDebugManifest
+2026-12-04T05:20:17.6868939Z > Task :app:processDebugManifestForPackage
+2026-12-04T05:20:17.6873515Z > Task :app:mergeDebugJniLibFolders
+2026-12-04T05:20:17.9867087Z > Task :app:mergeDebugResources
+2026-12-04T05:20:17.9893680Z > Task :app:mergeDebugNativeLibs
+2026-12-04T05:20:17.9934280Z > Task :core:media:stripDebugDebugSymbols NO-SOURCE
+2026-12-04T05:20:18.0914187Z > Task :core:media:copyDebugJniLibsProjectAndLocalJars
+2026-12-04T05:20:18.0943616Z > Task :core:media:extractDebugAnnotations
+2026-12-04T05:20:18.0973433Z > Task :core:media:extractDeepLinksForAarDebug
+2026-12-04T05:20:18.1003441Z > Task :core:media:mergeDebugGeneratedProguardFiles
+2026-12-04T05:20:18.1033319Z > Task :core:media:mergeDebugConsumerProguardFiles
+2026-12-04T05:20:18.1063198Z > Task :core:media:prepareDebugArtProfile
+2026-12-04T05:20:18.1093240Z > Task :core:media:prepareLintJarForPublish
+2026-12-04T05:20:18.1123225Z > Task :core:media:mergeDebugJavaResource
+2026-12-04T05:20:18.1150771Z > Task :core:media:syncDebugLibJars
+2026-12-04T05:20:18.2893458Z 
+2026-12-04T05:20:18.2903665Z > Task :app:stripDebugDebugSymbols
+2026-12-04T05:20:18.2934258Z Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libass.so, libavcodec.so, libavformat.so, libavutil.so, libdatastore_shared_counter.so, libmedia3ext.so, libmediainfo.so, libswresample.so, libswscale.so. Run with --info option to learn more.
+2026-12-04T05:20:18.2943262Z 
+2026-12-04T05:20:18.2943565Z > Task :app:validateSigningDebug FAILED
+2026-12-04T05:20:19.7866420Z > Task :app:processDebugResources
+2026-12-04T05:20:19.9883712Z 
+2026-12-04T05:20:19.9884792Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796361528157.json
+2026-12-04T05:20:19.9889349Z FAILURE: Build failed with an exception.
+2026-12-04T05:20:19.9889609Z 
+2026-12-04T05:20:19.9889812Z 
+2026-12-04T05:20:19.9890272Z [Incubating] Problems report is available at: file:///home/runner/work/PlayerYou/PlayerYou/build/reports/problems/problems-report.html
+2026-12-04T05:20:19.9891713Z * What went wrong:
+2026-12-04T05:20:19.9891872Z 
+2026-12-04T05:20:19.9892411Z Execution failed for task ':app:validateSigningDebug' (registered by plugin 'com.android.internal.application').
+2026-12-04T05:20:19.9893312Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+2026-12-04T05:20:19.9894713Z > Keystore file '/home/runner/work/PlayerYou/PlayerYou/app/debug.keystore' not found for signing config 'debug'.
+2026-12-04T05:20:19.9895164Z 
+2026-12-04T05:20:19.9895340Z 
+2026-12-04T05:20:19.9895767Z You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+2026-12-04T05:20:19.9896536Z * Try:
+2026-12-04T05:20:19.9896671Z 
+2026-12-04T05:20:19.9897028Z > Run with --info or --debug option to get more log output.
+2026-12-04T05:20:19.9897836Z For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+2026-12-04T05:20:19.9898896Z > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+2026-12-04T05:20:19.9899352Z 331 actionable tasks: 331 executed
+2026-12-04T05:20:19.9899874Z > Get more help at https://help.gradle.org.
+2026-12-04T05:20:19.9900224Z 
+2026-12-04T05:20:19.9900460Z * Exception is:
+2026-12-04T05:20:19.9901285Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:validateSigningDebug' (registered by plugin 'com.android.internal.application').
+2026-12-04T05:20:19.9902545Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.lambda$doExecute$1(DefaultTaskNodeExecutor.java:367)
+2026-12-04T05:20:19.9903539Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+2026-12-04T05:20:19.9904374Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.doExecute(DefaultTaskNodeExecutor.java:365)
+2026-12-04T05:20:19.9905487Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeTrackingTaskIdentity(DefaultTaskNodeExecutor.java:332)
+2026-12-04T05:20:19.9906775Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeFinalizingProperties(DefaultTaskNodeExecutor.java:318)
+2026-12-04T05:20:19.9907998Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeSkippingWithNoActions(DefaultTaskNodeExecutor.java:289)
+2026-12-04T05:20:19.9909187Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeSkippingOnlyIf(DefaultTaskNodeExecutor.java:272)
+2026-12-04T05:20:19.9910352Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeCatchingFailures(DefaultTaskNodeExecutor.java:228)
+2026-12-04T05:20:19.9911561Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeWithFallbackOperationId(DefaultTaskNodeExecutor.java:197)
+2026-12-04T05:20:19.9912852Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.executeWithLifecycle(DefaultTaskNodeExecutor.java:171)
+2026-12-04T05:20:19.9913946Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.access$000(DefaultTaskNodeExecutor.java:67)
+2026-12-04T05:20:19.9914929Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor$1.run(DefaultTaskNodeExecutor.java:136)
+2026-12-04T05:20:19.9915896Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+2026-12-04T05:20:19.9916885Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+2026-12-04T05:20:19.9917890Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+2026-12-04T05:20:19.9918888Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+2026-12-04T05:20:19.9919900Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+2026-12-04T05:20:19.9921117Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+2026-12-04T05:20:19.9922114Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+2026-12-04T05:20:19.9923231Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.execute(DefaultTaskNodeExecutor.java:133)
+2026-12-04T05:20:19.9924266Z 	at org.gradle.execution.plan.LocalTaskNode.execute(LocalTaskNode.java:229)
+2026-12-04T05:20:19.9925106Z 	at org.gradle.execution.DefaultBuildWorkExecutor.lambda$executePlan$0(DefaultBuildWorkExecutor.java:153)
+2026-12-04T05:20:19.9926077Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.lambda$execute$0(DefaultPlanExecutor.java:476)
+2026-12-04T05:20:19.9927046Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+2026-12-04T05:20:19.9927974Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:475)
+2026-12-04T05:20:19.9928899Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:392)
+2026-12-04T05:20:19.9929823Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:65)
+2026-12-04T05:20:19.9930735Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+2026-12-04T05:20:19.9931836Z Caused by: org.gradle.api.InvalidUserDataException: Keystore file '/home/runner/work/PlayerYou/PlayerYou/app/debug.keystore' not found for signing config 'debug'.
+2026-12-04T05:20:19.9933080Z 	at com.android.build.gradle.internal.tasks.ValidateSigningTask.doTaskAction(ValidateSigningTask.kt:100)
+2026-12-04T05:20:19.9934194Z 	at com.android.build.gradle.internal.tasks.NonIncrementalTask$taskAction$$inlined$recordTaskAction$1.invoke(BaseTask.kt:72)
+2026-12-04T05:20:19.9935087Z 	at com.android.build.gradle.internal.tasks.Blocks.recordSpan(Blocks.java:51)
+2026-12-04T05:20:19.9935867Z 	at com.android.build.gradle.internal.tasks.NonIncrementalTask.taskAction(NonIncrementalTask.kt:71)
+2026-12-04T05:20:19.9936673Z 	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+2026-12-04T05:20:19.9937497Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+2026-12-04T05:20:19.9938448Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+2026-12-04T05:20:19.9939392Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+2026-12-04T05:20:19.9940277Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:268)
+2026-12-04T05:20:19.9941229Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+2026-12-04T05:20:19.9942329Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+2026-12-04T05:20:19.9943469Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+2026-12-04T05:20:19.9944487Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+2026-12-04T05:20:19.9945513Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+2026-12-04T05:20:19.9946550Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+2026-12-04T05:20:19.9947446Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+2026-12-04T05:20:19.9948257Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:253)
+2026-12-04T05:20:19.9949053Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:236)
+2026-12-04T05:20:19.9949991Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:219)
+2026-12-04T05:20:19.9951489Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:185)
+2026-12-04T05:20:19.9952381Z 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:167)
+2026-12-04T05:20:19.9953369Z 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+2026-12-04T05:20:19.9954354Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:137)
+2026-12-04T05:20:19.9955084Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:134)
+2026-12-04T05:20:19.9956049Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+2026-12-04T05:20:19.9957252Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+2026-12-04T05:20:19.9958352Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+2026-12-04T05:20:19.9959341Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+2026-12-04T05:20:19.9960325Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+2026-12-04T05:20:19.9961300Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+2026-12-04T05:20:19.9962253Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+2026-12-04T05:20:19.9963281Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:134)
+2026-12-04T05:20:19.9964078Z 	at org.gradle.internal.execution.steps.ExecuteStep$Mutable.execute(ExecuteStep.java:80)
+2026-12-04T05:20:19.9964923Z 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+2026-12-04T05:20:19.9966054Z 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+2026-12-04T05:20:19.9966891Z 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+2026-12-04T05:20:19.9967792Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+2026-12-04T05:20:19.9968796Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+2026-12-04T05:20:19.9969836Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:67)
+2026-12-04T05:20:19.9970909Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:39)
+2026-12-04T05:20:19.9971818Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:19.9972993Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:42)
+2026-12-04T05:20:19.9974069Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:24)
+2026-12-04T05:20:19.9975150Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+2026-12-04T05:20:19.9976245Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+2026-12-04T05:20:19.9977313Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+2026-12-04T05:20:19.9979261Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+2026-12-04T05:20:19.9980171Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:19.9981007Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+2026-12-04T05:20:19.9981886Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:76)
+2026-12-04T05:20:19.9983014Z 	at org.gradle.internal.Either$Right.fold(Either.java:176)
+2026-12-04T05:20:19.9983780Z 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+2026-12-04T05:20:19.9984557Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+2026-12-04T05:20:19.9985346Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+2026-12-04T05:20:19.9986420Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:46)
+2026-12-04T05:20:19.9987800Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(StoreExecutionStateStep.java:35)
+2026-12-04T05:20:19.9988675Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:19.9989410Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+2026-12-04T05:20:19.9990190Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+2026-12-04T05:20:19.9990850Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+2026-12-04T05:20:19.9991468Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+2026-12-04T05:20:19.9992269Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+2026-12-04T05:20:19.9993424Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+2026-12-04T05:20:19.9994360Z 	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:70)
+2026-12-04T05:20:19.9995280Z 	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeDelegate(ResolveMutableCachingStateStep.java:32)
+2026-12-04T05:20:19.9996260Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:69)
+2026-12-04T05:20:19.9997251Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:37)
+2026-12-04T05:20:19.9998153Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+2026-12-04T05:20:19.9998961Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+2026-12-04T05:20:19.9999690Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:20.0000366Z 	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:78)
+2026-12-04T05:20:20.0001111Z 	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(ValidateStep.java:64)
+2026-12-04T05:20:20.0001815Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:104)
+2026-12-04T05:20:20.0002489Z 	at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateStep.java:64)
+2026-12-04T05:20:20.0003583Z 	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+2026-12-04T05:20:20.0004738Z 	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+2026-12-04T05:20:20.0005871Z 	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+2026-12-04T05:20:20.0006967Z 	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNonEmptySources(SkipEmptyMutableWorkStep.java:210)
+2026-12-04T05:20:20.0008009Z 	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:85)
+2026-12-04T05:20:20.0008932Z 	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable(SkipEmptyMutableWorkStep.java:53)
+2026-12-04T05:20:20.0009961Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:20.0010803Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+2026-12-04T05:20:20.0011846Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:36)
+2026-12-04T05:20:20.0013346Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeMutable(LoadPreviousExecutionStateStep.java:23)
+2026-12-04T05:20:20.0014105Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:20.0014783Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+2026-12-04T05:20:20.0015582Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+2026-12-04T05:20:20.0016292Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:20.0017078Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$executeMutable$0(AssignMutableWorkspaceStep.java:34)
+2026-12-04T05:20:20.0017887Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:314)
+2026-12-04T05:20:20.0018706Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:30)
+2026-12-04T05:20:20.0019672Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutable(AssignMutableWorkspaceStep.java:21)
+2026-12-04T05:20:20.0020436Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+2026-12-04T05:20:20.0021138Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+2026-12-04T05:20:20.0021851Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+2026-12-04T05:20:20.0022906Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+2026-12-04T05:20:20.0023973Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+2026-12-04T05:20:20.0025038Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+2026-12-04T05:20:20.0025917Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+2026-12-04T05:20:20.0026620Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+2026-12-04T05:20:20.0027312Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+2026-12-04T05:20:20.0027961Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+2026-12-04T05:20:20.0028686Z 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+2026-12-04T05:20:20.0029533Z 	at org.gradle.api.internal.tasks.execution.DefaultTaskNodeExecutor.doExecute(DefaultTaskNodeExecutor.java:364)
+2026-12-04T05:20:20.0030123Z 	... 25 more
+2026-12-04T05:20:20.0030264Z 
+2026-12-04T05:20:20.0030272Z 
+2026-12-04T05:20:20.0030386Z BUILD FAILED in 1m 36s
+2026-12-04T05:20:20.4415190Z ##[error]Process completed with exit code 1.

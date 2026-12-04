@@ -99,6 +99,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.EmojiSupportMatch
 import androidx.compose.ui.text.PlatformParagraphStyle
@@ -582,8 +583,8 @@ private fun ExpressiveTopLevelFab(
 }
 
 /**
- * Places the navigation pill centered while reserving room for the circular action button at the end,
- * shifting the pill toward the start only by the deficit on narrower screens.
+ * Places the navigation pill centered while reserving room for the circular action button at the
+ * end, shifting the pill toward the start only by the deficit on narrower screens.
  */
 @Composable
 private fun PillAndButton(
@@ -745,8 +746,9 @@ private fun NavigationTab(
                 .graphicsLayer { alpha = iconAlpha },
             verticalAlignment = Alignment.CenterVertically,
         ) {
+            val icon = if (selected) destination.selectedIcon else destination.unselectedIcon
             Icon(
-                imageVector = if (selected) destination.selectedIcon else destination.unselectedIcon,
+                imageVector = icon,
                 contentDescription = null,
                 tint = contentColor,
                 modifier = Modifier.size(22.dp),
@@ -974,7 +976,10 @@ fun NextNavigationRail(
                 },
                 modifier = Modifier
                     .tvFocusRing(shape = CircleShape)
-                    .semantics { contentDescription = label },
+                    .semantics {
+                        contentDescription = label
+                        role = Role.Tab
+                    },
             )
         }
     }

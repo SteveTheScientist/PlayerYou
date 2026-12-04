@@ -1,0 +1,1144 @@
+﻿2026-12-04T05:18:23.7008601Z Current runner version: '2.338.2'
+2026-12-04T05:18:23.7031120Z ##[group]Runner Image Provisioner
+2026-12-04T05:18:23.7031945Z Hosted Compute Agent
+2026-12-04T05:18:23.7032587Z Version: 20261111.635
+2026-12-04T05:18:23.7033217Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-04T05:18:23.7033895Z Build Date: 2026-11-11T01:49:01Z
+2026-12-04T05:18:23.7034617Z Worker ID: {13b5e330-55e1-4a10-8850-6df5bc3aa1d2}
+2026-12-04T05:18:23.7035286Z Region: eastus3
+2026-12-04T05:18:23.7035855Z Cloud: Azure
+2026-12-04T05:18:23.7036363Z ##[endgroup]
+2026-12-04T05:18:23.7037523Z ##[group]Operating System
+2026-12-04T05:18:23.7038131Z Ubuntu
+2026-12-04T05:18:23.7038625Z 26.04.1
+2026-12-04T05:18:23.7039114Z LTS
+2026-12-04T05:18:23.7039792Z ##[endgroup]
+2026-12-04T05:18:23.7040347Z ##[group]Runner Image
+2026-12-04T05:18:23.7041357Z Image: ubuntu-26.04
+2026-12-04T05:18:23.7041904Z Version: 20261129.15.1
+2026-12-04T05:18:23.7043118Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-04T05:18:23.7044569Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-04T05:18:23.7045589Z ##[endgroup]
+2026-12-04T05:18:23.7046807Z ##[group]GITHUB_TOKEN Permissions
+2026-12-04T05:18:23.7049124Z Contents: read
+2026-12-04T05:18:23.7049861Z Metadata: read
+2026-12-04T05:18:23.7050439Z Packages: read
+2026-12-04T05:18:23.7050978Z ##[endgroup]
+2026-12-04T05:18:23.7052907Z Secret source: Actions
+2026-12-04T05:18:23.7053836Z Cache mode: write
+2026-12-04T05:18:23.7054808Z Prepare workflow directory
+2026-12-04T05:18:23.7367332Z Prepare all required actions
+2026-12-04T05:18:23.7434079Z Getting action download info
+2026-12-04T05:18:23.9798522Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-04T05:18:24.0755451Z Download action repository 'actions/setup-java@v5' (SHA:b6effb05e454b25005698d916606bdc6ffcbf961)
+2026-12-04T05:18:24.4719975Z Download action repository 'gradle/actions@v6' (SHA:8da46b539cd8fe6ab27ca75128919a18d757604c)
+2026-12-04T05:18:25.5214723Z Download action repository 'reactivecircus/android-emulator-runner@v2' (SHA:a421e43855164a8197daf9d8d40fe71c6996bb0d)
+2026-12-04T05:18:25.7496411Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-04T05:18:25.9560293Z Complete job name: Instrumentation tests (Google ATD API 35)
+2026-12-04T05:18:26.0380941Z ##[group]Run actions/checkout@v7
+2026-12-04T05:18:26.0381704Z with:
+2026-12-04T05:18:26.0382351Z   repository: SteveTheScientist/PlayerYou
+2026-12-04T05:18:26.0385355Z   token: ***
+2026-12-04T05:18:26.0385793Z   ssh-strict: true
+2026-12-04T05:18:26.0386269Z   ssh-user: git
+2026-12-04T05:18:26.0386704Z   persist-credentials: true
+2026-12-04T05:18:26.0387154Z   clean: true
+2026-12-04T05:18:26.0387595Z   sparse-checkout-cone-mode: true
+2026-12-04T05:18:26.0388090Z   fetch-depth: 1
+2026-12-04T05:18:26.0388527Z   fetch-tags: false
+2026-12-04T05:18:26.0388951Z   show-progress: true
+2026-12-04T05:18:26.0389446Z   lfs: false
+2026-12-04T05:18:26.0390274Z   submodules: false
+2026-12-04T05:18:26.0390875Z   set-safe-directory: true
+2026-12-04T05:18:26.0391487Z   allow-unsafe-pr-checkout: false
+2026-12-04T05:18:26.0392230Z ##[endgroup]
+2026-12-04T05:18:26.2853067Z Syncing repository: SteveTheScientist/PlayerYou
+2026-12-04T05:18:26.2855810Z ##[group]Getting Git version info
+2026-12-04T05:18:26.2857158Z Working directory is '/home/runner/work/PlayerYou/PlayerYou'
+2026-12-04T05:18:26.2858256Z [command]/usr/bin/git version
+2026-12-04T05:18:26.2859879Z git version 2.56.1
+2026-12-04T05:18:26.2880218Z ##[endgroup]
+2026-12-04T05:18:26.2890980Z Temporarily overriding HOME='/home/runner/work/_temp/ac7a48ee-2421-48b0-912a-1b5bf7eed209' before making global git config changes
+2026-12-04T05:18:26.2893057Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-04T05:18:26.2895409Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PlayerYou/PlayerYou
+2026-12-04T05:18:26.2958132Z Deleting the contents of '/home/runner/work/PlayerYou/PlayerYou'
+2026-12-04T05:18:26.2962394Z ##[group]Determining repository object format
+2026-12-04T05:18:26.2963827Z ##[endgroup]
+2026-12-04T05:18:26.2965179Z ##[group]Initializing the repository
+2026-12-04T05:18:26.2967236Z [command]/usr/bin/git init /home/runner/work/PlayerYou/PlayerYou
+2026-12-04T05:18:26.3061031Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-04T05:18:26.3062792Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-04T05:18:26.3063640Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-04T05:18:26.3064234Z hint: call:
+2026-12-04T05:18:26.3064662Z hint:
+2026-12-04T05:18:26.3065185Z hint: 	git config --global init.defaultBranch <name>
+2026-12-04T05:18:26.3065678Z hint:
+2026-12-04T05:18:26.3066157Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-04T05:18:26.3066883Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-04T05:18:26.3067482Z hint:
+2026-12-04T05:18:26.3067903Z hint: 	git branch -m <name>
+2026-12-04T05:18:26.3068375Z hint:
+2026-12-04T05:18:26.3068883Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-04T05:18:26.3074577Z Initialized empty Git repository in /home/runner/work/PlayerYou/PlayerYou/.git/
+2026-12-04T05:18:26.3084049Z [command]/usr/bin/git remote add origin https://github.com/SteveTheScientist/PlayerYou
+2026-12-04T05:18:26.3134788Z ##[endgroup]
+2026-12-04T05:18:26.3136084Z ##[group]Disabling automatic garbage collection
+2026-12-04T05:18:26.3137966Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-04T05:18:26.3169178Z ##[endgroup]
+2026-12-04T05:18:26.3170895Z ##[group]Setting up auth
+2026-12-04T05:18:26.3173564Z Removing SSH command configuration
+2026-12-04T05:18:26.3174621Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-04T05:18:26.3209265Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-04T05:18:26.3622157Z Removing HTTP extra header
+2026-12-04T05:18:26.3629799Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-04T05:18:26.3670583Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-04T05:18:26.3893399Z Removing includeIf entries pointing to credentials config files
+2026-12-04T05:18:26.3897190Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-04T05:18:26.3925647Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-04T05:18:26.4136026Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-04T05:18:26.4165875Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git.path /home/runner/work/_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:18:26.4192191Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:18:26.4223146Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:18:26.4248999Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:18:26.4275780Z ##[endgroup]
+2026-12-04T05:18:26.4276613Z ##[group]Fetching the repository
+2026-12-04T05:18:26.4281662Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1f2249dc47e05cdcfdfe4e1f4d39820c08578107:refs/remotes/origin/main
+2026-12-04T05:18:27.1409452Z From https://github.com/SteveTheScientist/PlayerYou
+2026-12-04T05:18:27.1410541Z  * [new ref]         1f2249dc47e05cdcfdfe4e1f4d39820c08578107 -> origin/main
+2026-12-04T05:18:27.1431205Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-04T05:18:27.1448841Z   origin/main
+2026-12-04T05:18:27.1457893Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-04T05:18:27.1488859Z 1f2249dc47e05cdcfdfe4e1f4d39820c08578107
+2026-12-04T05:18:27.1491440Z ##[endgroup]
+2026-12-04T05:18:27.1492426Z ##[group]Determining the checkout info
+2026-12-04T05:18:27.1493168Z ##[endgroup]
+2026-12-04T05:18:27.1500942Z [command]/usr/bin/git sparse-checkout disable
+2026-12-04T05:18:27.1546091Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-04T05:18:27.1575097Z ##[group]Checking out the ref
+2026-12-04T05:18:27.1580451Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-04T05:18:27.2279865Z Switched to a new branch 'main'
+2026-12-04T05:18:27.2285476Z branch 'main' set up to track 'origin/main'.
+2026-12-04T05:18:27.2294338Z ##[endgroup]
+2026-12-04T05:18:27.2334237Z [command]/usr/bin/git log -1 --format=%H
+2026-12-04T05:18:27.2356039Z 1f2249dc47e05cdcfdfe4e1f4d39820c08578107
+2026-12-04T05:18:27.2651916Z ##[group]Run actions/setup-java@v5
+2026-12-04T05:18:27.2652349Z with:
+2026-12-04T05:18:27.2652683Z   java-version: 21
+2026-12-04T05:18:27.2653053Z   distribution: temurin
+2026-12-04T05:18:27.2653440Z   java-package: jdk
+2026-12-04T05:18:27.2653775Z   check-latest: false
+2026-12-04T05:18:27.2654150Z   set-default: true
+2026-12-04T05:18:27.2654497Z   verify-signature: false
+2026-12-04T05:18:27.2654862Z   server-id: github
+2026-12-04T05:18:27.2655273Z   server-username: GITHUB_ACTOR
+2026-12-04T05:18:27.2655679Z   server-password: GITHUB_TOKEN
+2026-12-04T05:18:27.2656089Z   overwrite-settings: true
+2026-12-04T05:18:27.2656459Z   job-status: success
+2026-12-04T05:18:27.2658846Z   token: ***
+2026-12-04T05:18:27.2659231Z   show-download-progress: false
+2026-12-04T05:18:27.2659762Z ##[endgroup]
+2026-12-04T05:18:27.4131598Z ##[group]Installed distributions
+2026-12-04T05:18:27.4250401Z Resolved Java 21.0.13+2 from tool-cache
+2026-12-04T05:18:27.4251388Z Setting Java 21.0.13+2 as the default
+2026-12-04T05:18:27.4260035Z Creating toolchains.xml for JDK version 21 from temurin
+2026-12-04T05:18:27.4327823Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-04T05:18:27.4328347Z 
+2026-12-04T05:18:27.4328669Z Java configuration:
+2026-12-04T05:18:27.4329346Z   Distribution: temurin
+2026-12-04T05:18:27.4330175Z   Version: 21.0.13+2
+2026-12-04T05:18:27.4330938Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:27.4331560Z 
+2026-12-04T05:18:27.4332387Z ##[endgroup]
+2026-12-04T05:18:27.4381751Z Creating settings.xml with server-id: github
+2026-12-04T05:18:27.4382710Z Writing to /home/runner/.m2/settings.xml
+2026-12-04T05:18:27.4384235Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+2026-12-04T05:18:27.4675413Z ##[group]Run gradle/actions/setup-gradle@v6
+2026-12-04T05:18:27.4675828Z with:
+2026-12-04T05:18:27.4676247Z   validate-wrappers: true
+2026-12-04T05:18:27.4676665Z   gradle-home-cache-cleanup: true
+2026-12-04T05:18:27.4677069Z   cache-provider: enhanced
+2026-12-04T05:18:27.4677441Z   cache-disabled: false
+2026-12-04T05:18:27.4677788Z   cache-read-only: false
+2026-12-04T05:18:27.4678187Z   cache-write-only: false
+2026-12-04T05:18:27.4678588Z   cache-overwrite-existing: false
+2026-12-04T05:18:27.4678980Z   cache-cleanup: on-success
+2026-12-04T05:18:27.4679414Z   gradle-home-cache-includes: caches
+notifications
+
+2026-12-04T05:18:27.4680255Z   add-job-summary: always
+2026-12-04T05:18:27.4680710Z   add-job-summary-as-pr-comment: never
+2026-12-04T05:18:27.4681115Z   dependency-graph: disabled
+2026-12-04T05:18:27.4681547Z   dependency-graph-report-dir: dependency-graph-reports
+2026-12-04T05:18:27.4682039Z   dependency-graph-continue-on-failure: true
+2026-12-04T05:18:27.4682587Z   build-scan-publish: false
+2026-12-04T05:18:27.4682994Z   allow-snapshot-wrappers: false
+2026-12-04T05:18:27.4683393Z   gradle-home-cache-strict-match: false
+2026-12-04T05:18:27.4683812Z   workflow-job-context: null
+2026-12-04T05:18:27.4686217Z   github-token: ***
+2026-12-04T05:18:27.4686565Z env:
+2026-12-04T05:18:27.4687015Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:27.4687596Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:27.4688114Z   MAVEN_ARGS: -ntp
+2026-12-04T05:18:27.4688450Z ##[endgroup]
+2026-12-04T05:18:28.8240160Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+2026-12-04T05:18:28.8245500Z Enhanced Caching: This build is using the proprietary 'gradle-actions-caching' provider for optimized caching support. See https://github.com/gradle/actions/blob/main/DISTRIBUTION.md for terms of use and opt-out instructions.
+2026-12-04T05:18:28.9060048Z ##[group]Restore Gradle state from cache
+2026-12-04T05:18:29.0164213Z Cache hit for restore-key: gradle-home-v2|Linux-X64|instrumentation[cf940f3ebadc02090f040e056cc1a147]-4d01ea655fee0ad6c6342017c939760018cca5b3
+2026-12-04T05:18:29.4503433Z Received 8298650 of 8298650 (100.0%), 25.0 MBs/sec
+2026-12-04T05:18:29.4510836Z Cache Size: ~8 MB (8298650 B)
+2026-12-04T05:18:29.4537444Z [command]/usr/bin/tar -xf /home/runner/work/_temp/e5320d3c-e2cf-4f0c-bf3b-4e4aafa9360a/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:29.5919508Z Cache restored successfully
+2026-12-04T05:18:29.5926179Z Restored cache entry with key gradle-home-v2|Linux-X64|instrumentation[cf940f3ebadc02090f040e056cc1a147]-1f2249dc47e05cdcfdfe4e1f4d39820c08578107 in 685ms
+2026-12-04T05:18:29.6946407Z Cache hit for: gradle-dependencies-v2-ae7050bb8029e908a05b34bd488fc28b
+2026-12-04T05:18:29.7007565Z Cache hit for: gradle-wrapper-zips-v2-21d8c3159a7bdda2c875de797dda01da
+2026-12-04T05:18:29.7020773Z Cache hit for: gradle-instrumented-jars-v2-45029a4f7db764cd5e32ea10e45d6822
+2026-12-04T05:18:29.7062184Z Cache hit for: gradle-java-toolchains-v2-57802292e8354a989f6e3bf59419e75e
+2026-12-04T05:18:29.7065818Z Cache hit for: gradle-groovy-dsl-v2-3cf97e90d2fd50b889c86dd3f7517c93
+2026-12-04T05:18:29.7107124Z Cache hit for: gradle-kotlin-dsl-v2-49d8e1408e91a8c5d31e1934aa0114f2
+2026-12-04T05:18:29.7132276Z Cache hit for: gradle-transforms-v2-893504f39fceb0699757fd70b0f2128c
+2026-12-04T05:18:29.9778479Z Received 60276 of 60276 (100.0%), 0.4 MBs/sec
+2026-12-04T05:18:29.9779428Z Cache Size: ~0 MB (60276 B)
+2026-12-04T05:18:29.9804715Z [command]/usr/bin/tar -xf /home/runner/work/_temp/6e8aeef7-a5f4-4dd6-98ae-a7fae3edd464/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:29.9876515Z Received 335714 of 335714 (100.0%), 2.3 MBs/sec
+2026-12-04T05:18:29.9877728Z Cache Size: ~0 MB (335714 B)
+2026-12-04T05:18:29.9945525Z Cache restored successfully
+2026-12-04T05:18:29.9955084Z Restored cache entry with key gradle-instrumented-jars-v2-45029a4f7db764cd5e32ea10e45d6822 in 401ms
+2026-12-04T05:18:30.0151412Z [command]/usr/bin/tar -xf /home/runner/work/_temp/8f498f01-ece7-44c5-bc36-a47f421a3392/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:30.0329982Z Received 91244 of 91244 (100.0%), 0.5 MBs/sec
+2026-12-04T05:18:30.0330995Z Cache Size: ~0 MB (91244 B)
+2026-12-04T05:18:30.0791701Z Cache restored successfully
+2026-12-04T05:18:30.1116886Z Restored cache entry with key gradle-kotlin-dsl-v2-49d8e1408e91a8c5d31e1934aa0114f2 in 517ms
+2026-12-04T05:18:30.1818065Z [command]/usr/bin/tar -xf /home/runner/work/_temp/2e433b4f-4947-4a30-a647-b08d78344956/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:30.2228329Z Cache restored successfully
+2026-12-04T05:18:30.2627862Z Restored cache entry with key gradle-groovy-dsl-v2-3cf97e90d2fd50b889c86dd3f7517c93 in 668ms
+2026-12-04T05:18:30.7352887Z Received 109051904 of 134199105 (81.3%), 102.8 MBs/sec
+2026-12-04T05:18:30.8065935Z Received 58720256 of 465340534 (12.6%), 54.7 MBs/sec
+2026-12-04T05:18:30.8067109Z Received 96468992 of 517196192 (18.7%), 90.7 MBs/sec
+2026-12-04T05:18:30.8433024Z Received 50331648 of 339877848 (14.8%), 47.3 MBs/sec
+2026-12-04T05:18:30.9658803Z Received 134199105 of 134199105 (100.0%), 103.1 MBs/sec
+2026-12-04T05:18:30.9659926Z Cache Size: ~128 MB (134199105 B)
+2026-12-04T05:18:31.1600705Z [command]/usr/bin/tar -xf /home/runner/work/_temp/9edda04f-532d-4d02-b15d-c86b48665ed0/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:31.4049833Z Cache restored successfully
+2026-12-04T05:18:31.4155363Z Restored cache entry with key gradle-wrapper-zips-v2-21d8c3159a7bdda2c875de797dda01da in 1822ms
+2026-12-04T05:18:31.8111754Z Received 180355072 of 465340534 (38.8%), 84.9 MBs/sec
+2026-12-04T05:18:31.8122524Z Received 218103808 of 517196192 (42.2%), 103.1 MBs/sec
+2026-12-04T05:18:31.8467953Z Received 213909504 of 339877848 (62.9%), 101.1 MBs/sec
+2026-12-04T05:18:32.6125741Z Received 339877848 of 339877848 (100.0%), 116.4 MBs/sec
+2026-12-04T05:18:32.6127377Z Cache Size: ~324 MB (339877848 B)
+2026-12-04T05:18:32.6565487Z [command]/usr/bin/tar -xf /home/runner/work/_temp/3b805ad6-c428-442a-98a5-f95dc7dec962/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:32.8181821Z Received 339738624 of 465340534 (73.0%), 106.8 MBs/sec
+2026-12-04T05:18:32.8201208Z Received 310378496 of 517196192 (60.0%), 97.9 MBs/sec
+2026-12-04T05:18:33.6156718Z Received 465340534 of 465340534 (100.0%), 115.8 MBs/sec
+2026-12-04T05:18:33.6171488Z Cache Size: ~444 MB (465340534 B)
+2026-12-04T05:18:33.6592883Z [command]/usr/bin/tar -xf /home/runner/work/_temp/9048c88b-8419-4aa8-9b12-a7de14d72c72/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:33.8188287Z Received 465567744 of 517196192 (90.0%), 110.3 MBs/sec
+2026-12-04T05:18:34.0095075Z Received 517196192 of 517196192 (100.0%), 117.0 MBs/sec
+2026-12-04T05:18:34.0101125Z Cache Size: ~493 MB (517196192 B)
+2026-12-04T05:18:34.0416101Z [command]/usr/bin/tar -xf /home/runner/work/_temp/3fe974a2-1016-4ca9-9e7d-889e7edab4f3/cache.tzst -P -C /home/runner/work/PlayerYou/PlayerYou --use-compress-program unzstd
+2026-12-04T05:18:36.6715331Z Cache restored successfully
+2026-12-04T05:18:36.7012417Z Restored cache entry with key gradle-dependencies-v2-ae7050bb8029e908a05b34bd488fc28b in 7107ms
+2026-12-04T05:18:39.2455729Z Cache restored successfully
+2026-12-04T05:18:39.2572386Z Restored cache entry with key gradle-transforms-v2-893504f39fceb0699757fd70b0f2128c in 9662ms
+2026-12-04T05:18:40.4033135Z Cache restored successfully
+2026-12-04T05:18:40.4261842Z Restored cache entry with key gradle-java-toolchains-v2-57802292e8354a989f6e3bf59419e75e in 10832ms
+2026-12-04T05:18:40.4273007Z ##[endgroup]
+2026-12-04T05:18:40.4496862Z ##[group]All Gradle Wrapper jars are valid
+2026-12-04T05:18:40.4499249Z ✓ Found known Gradle Wrapper JAR files:
+2026-12-04T05:18:40.4500940Z   7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d gradle/wrapper/gradle-wrapper.jar
+2026-12-04T05:18:40.4502591Z ##[endgroup]
+2026-12-04T05:18:40.5242544Z ##[group]Run echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+2026-12-04T05:18:40.5244093Z [36;1mecho 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules[0m
+2026-12-04T05:18:40.5245225Z [36;1msudo udevadm control --reload-rules[0m
+2026-12-04T05:18:40.5246278Z [36;1msudo udevadm trigger --name-match=kvm[0m
+2026-12-04T05:18:40.5279853Z shell: /usr/bin/bash -e {0}
+2026-12-04T05:18:40.5280474Z env:
+2026-12-04T05:18:40.5281189Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:40.5282181Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:40.5283035Z   MAVEN_ARGS: -ntp
+2026-12-04T05:18:40.5283622Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-04T05:18:40.5284322Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-04T05:18:40.5285178Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-04T05:18:40.5286071Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-04T05:18:40.5287067Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-04T05:18:40.5287798Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-04T05:18:40.5288426Z ##[endgroup]
+2026-12-04T05:18:40.5516363Z KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"
+2026-12-04T05:18:40.6132647Z ##[group]Run reactivecircus/android-emulator-runner@v2
+2026-12-04T05:18:40.6133165Z with:
+2026-12-04T05:18:40.6133546Z   api-level: 35
+2026-12-04T05:18:40.6133976Z   target: google_atd
+2026-12-04T05:18:40.6134368Z   arch: x86_64
+2026-12-04T05:18:40.6134737Z   profile: pixel_6a
+2026-12-04T05:18:40.6135371Z   disable-animations: true
+2026-12-04T05:18:40.6135967Z   script: ./gradlew connectedDebugAndroidTest --no-parallel --max-workers=2 --stacktrace
+2026-12-04T05:18:40.6136548Z   cores: 2
+2026-12-04T05:18:40.6136944Z   avd-name: test
+2026-12-04T05:18:40.6137368Z   force-avd-creation: true
+2026-12-04T05:18:40.6137794Z   emulator-boot-timeout: 600
+2026-12-04T05:18:40.6138222Z   emulator-port: 5554
+2026-12-04T05:18:40.6138786Z   emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+2026-12-04T05:18:40.6139402Z   disable-spellchecker: false
+2026-12-04T05:18:40.6140135Z   disable-linux-hw-accel: auto
+2026-12-04T05:18:40.6140688Z   enable-hw-keyboard: false
+2026-12-04T05:18:40.6141105Z   channel: stable
+2026-12-04T05:18:40.6141478Z env:
+2026-12-04T05:18:40.6141951Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:40.6142618Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:18:40.6143162Z   MAVEN_ARGS: -ntp
+2026-12-04T05:18:40.6143555Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-04T05:18:40.6144038Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-04T05:18:40.6144544Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-04T05:18:40.6145140Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-04T05:18:40.6145744Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-04T05:18:40.6146251Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-04T05:18:40.6146730Z ##[endgroup]
+2026-12-04T05:18:40.6733938Z ##[group]Configure emulator
+2026-12-04T05:18:40.6735568Z API level: 35
+2026-12-04T05:18:40.6736348Z System image API level: 35
+2026-12-04T05:18:40.6737165Z target: google_atd
+2026-12-04T05:18:40.6738043Z CPU architecture: x86_64
+2026-12-04T05:18:40.6739043Z Hardware profile: pixel_6a
+2026-12-04T05:18:40.6740025Z Cores: 2
+2026-12-04T05:18:40.6740816Z RAM size: 
+2026-12-04T05:18:40.6741484Z Heap size: 
+2026-12-04T05:18:40.6743637Z SD card path or size: 
+2026-12-04T05:18:40.6745369Z Disk size: 
+2026-12-04T05:18:40.6745977Z AVD name: test
+2026-12-04T05:18:40.6746653Z force avd creation: true
+2026-12-04T05:18:40.6747371Z Emulator boot timeout: 600
+2026-12-04T05:18:40.6747927Z emulator port: 5554
+2026-12-04T05:18:40.6748706Z emulator options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+2026-12-04T05:18:40.6750052Z disable animations: true
+2026-12-04T05:18:40.6751072Z disable spellchecker: false
+2026-12-04T05:18:40.6751827Z disable Linux hardware acceleration: false
+2026-12-04T05:18:40.6752329Z enable hardware keyboard: false
+2026-12-04T05:18:40.6752903Z Channel: 0 (stable)
+2026-12-04T05:18:40.6753351Z Script:
+2026-12-04T05:18:40.6753861Z ./gradlew connectedDebugAndroidTest --no-parallel --max-workers=2 --stacktrace
+2026-12-04T05:18:40.6754678Z Pre emulator launch script:
+2026-12-04T05:18:40.6755434Z ##[endgroup]
+2026-12-04T05:18:40.6756048Z ##[group]Install Android SDK
+2026-12-04T05:18:40.6938411Z [command]/usr/bin/sh -c \yes | sdkmanager --licenses > /dev/null
+2026-12-04T05:18:47.7435688Z Installing latest build tools, platform tools, and platform.
+2026-12-04T05:18:47.7448155Z [command]/usr/bin/sh -c \sdkmanager --install 'build-tools;37.0.0' platform-tools 'platforms;android-35'> /dev/null
+2026-12-04T05:18:49.2802230Z Installing latest emulator.
+2026-12-04T05:18:49.2812076Z [command]/usr/bin/sh -c \sdkmanager --install emulator --channel=0 > /dev/null
+2026-12-04T05:18:59.7138248Z Installing system images.
+2026-12-04T05:18:59.7149888Z [command]/usr/bin/sh -c \sdkmanager --install 'system-images;android-35;google_atd;x86_64' --channel=0 > /dev/null
+2026-12-04T05:21:40.6020834Z ##[endgroup]
+2026-12-04T05:21:40.6025313Z ##[group]Create AVD
+2026-12-04T05:21:40.6026021Z Creating AVD.
+2026-12-04T05:21:40.6035768Z [command]/usr/bin/sh -c \echo no | avdmanager create avd --force -n test --package 'system-images;android-35;google_atd;x86_64' --device 'pixel_6a'
+2026-12-04T05:21:41.4006860Z Loading local repository...                                                     
+2026-12-04T05:21:41.4500855Z [=========                              ] 25% Loading local repository...       
+2026-12-04T05:21:41.4501763Z Auto-selecting single ABI x86_64
+2026-12-04T05:21:41.8869934Z [command]/usr/bin/sh -c \printf 'hw.cpu.ncore=2\n' >> /home/runner/.android/avd/test.avd/config.ini
+2026-12-04T05:21:41.8889312Z ##[endgroup]
+2026-12-04T05:21:41.8891178Z ##[group]Launch Emulator
+2026-12-04T05:21:41.8891850Z Starting emulator.
+2026-12-04T05:21:41.8902059Z [command]/usr/bin/sh -c \/usr/local/lib/android/sdk/emulator/emulator -port 5554 -avd test -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim &
+2026-12-04T05:21:41.9004224Z INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+2026-12-04T05:21:41.9005111Z INFO         | Graphics backend: gfxstream
+2026-12-04T05:21:41.9005874Z INFO         | Found systemPath /usr/local/lib/android/sdk/system-images/android-35/google_atd/x86_64/
+2026-12-04T05:21:41.9456307Z INFO         | Saving last run QEMU version for the AVD to 2
+2026-12-04T05:21:41.9458220Z INFO         | Increasing RAM size to 2560MB
+2026-12-04T05:21:41.9459070Z ##############################################################################
+2026-12-04T05:21:41.9460034Z ##                        WARNING - ACTION REQUIRED                         ##
+2026-12-04T05:21:41.9461029Z ##  Consider using the '-metrics-collection' flag to help improve the       ##
+2026-12-04T05:21:41.9462032Z ##  emulator by sending anonymized usage data. Or use the '-no-metrics'     ##
+2026-12-04T05:21:41.9462987Z ##  flag to bypass this warning and turn off the metrics collection.        ##
+2026-12-04T05:21:41.9463886Z ##  In a future release this warning will turn into a one-time blocking     ##
+2026-12-04T05:21:41.9464813Z ##  prompt to ask for explicit user input regarding metrics collection.     ##
+2026-12-04T05:21:41.9465656Z ##                                                                          ##
+2026-12-04T05:21:41.9466459Z ##  Please see '-help-metrics-collection' for more details. You can use     ##
+2026-12-04T05:21:41.9467434Z ##  '-metrics-to-file' or '-metrics-to-console' flags to see what type of   ##
+2026-12-04T05:21:41.9468379Z ##  data is being collected by emulator as part of usage statistics.        ##
+2026-12-04T05:21:41.9469202Z ##############################################################################
+2026-12-04T05:21:41.9470059Z INFO         | Guest GLES Driver: Auto (ext controls)
+2026-12-04T05:21:41.9470960Z INFO         | emuglConfig_init: vulkan_mode_selected:swiftshader gles_mode_selected:swiftshader
+2026-12-04T05:21:41.9471873Z INFO         | Checking system compatibility:
+2026-12-04T05:21:41.9472601Z INFO         |   Checking: hasSufficientDiskSpace
+2026-12-04T05:21:41.9473611Z INFO         |      Ok: Disk space requirements to run avd: `test` are met
+2026-12-04T05:21:41.9474867Z INFO         |   Checking: hasSufficientHwGpu
+2026-12-04T05:21:41.9475670Z INFO         |      Ok: Hardware GPU compatibility checks are not required
+2026-12-04T05:21:41.9476407Z INFO         |   Checking: hasSufficientSystem
+2026-12-04T05:21:41.9477119Z INFO         |      Ok: System requirements to run avd: `test` are met
+2026-12-04T05:21:41.9478547Z WARNING      | Feature QuickbootFileBacked is disabled due to stability issues, if you really want that, the environment variable ANDROID_EMU_FORCE_QUICKBOOT_FILE_BACKED need to set to 1
+2026-12-04T05:21:42.3770832Z ERROR        | Unable to connect to adb daemon on port: 5037
+2026-12-04T05:21:42.3809297Z INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 2962
+2026-12-04T05:21:42.3810994Z INFO         | Initializing gfxstream backend
+2026-12-04T05:21:42.3820653Z INFO         | startOpenglesRendererImpl: gpu info
+2026-12-04T05:21:42.3821315Z INFO         | 
+2026-12-04T05:21:42.3824935Z INFO         | initIcdPaths: ICD set to 'swiftshader', using Swiftshader ICD
+2026-12-04T05:21:42.3826450Z INFO         | Setting ICD filenames for the loader = /usr/local/lib/android/sdk/emulator/lib64/vulkan/vk_swiftshader_icd.json
+2026-12-04T05:21:42.3828088Z INFO         | SharedLibrary::open for [/usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/lib64/vulkan/libvulkan.so]
+2026-12-04T05:21:42.3829804Z INFO         | SharedLibrary::open for [/usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/lib64/vulkan/libvulkan.so.1]
+2026-12-04T05:21:42.3831087Z INFO         | SharedLibrary::open for [/usr/local/lib/android/sdk/emulator/lib64/vulkan/libvulkan.so]
+2026-12-04T05:21:42.3832044Z INFO         | Added library: /usr/local/lib/android/sdk/emulator/lib64/vulkan/libvulkan.so
+2026-12-04T05:21:42.3882452Z INFO         | Selecting Vulkan device: SwiftShader Device (Subzero), Version: 1.3.0
+2026-12-04T05:21:42.3883751Z INFO         | Using Vulkan externalMemoryMode: OpaqueFd for VkEmulation
+2026-12-04T05:21:42.4473646Z INFO         | Format VK_FORMAT_G10X6_B10X6R10X6_2PLANE_422_UNORM_3PACK16 does not support YCbCr sampler conversion
+2026-12-04T05:21:42.4504412Z INFO         | SharedLibrary::open for [libX11]
+2026-12-04T05:21:42.4505515Z WARNING      | Could not open libX11.so, try libX11.so.6
+2026-12-04T05:21:42.4506287Z INFO         | SharedLibrary::open for [libX11.so.6]
+2026-12-04T05:21:42.4506947Z INFO         | SharedLibrary::open for [libX11-xcb]
+2026-12-04T05:21:42.4507618Z WARNING      | Could not open libX11-xcb.so, try libX11-xcb.so.1
+2026-12-04T05:21:42.4508248Z INFO         | SharedLibrary::open for [libX11-xcb.so.1]
+2026-12-04T05:21:42.4559406Z INFO         | queryConfigs: Host EGL config 0x10 was not added
+2026-12-04T05:21:42.4560750Z INFO         | queryConfigs: Host EGL config 0x11 was not added
+2026-12-04T05:21:42.4561675Z INFO         | queryConfigs: Host EGL config 0x12 was not added
+2026-12-04T05:21:42.4563215Z INFO         | queryConfigs: Host EGL config 0x13 was not added
+2026-12-04T05:21:42.4564232Z INFO         | queryConfigs: Host EGL config 0x14 was not added
+2026-12-04T05:21:42.4565277Z INFO         | queryConfigs: Host EGL config 0x15 was not added
+2026-12-04T05:21:42.4566217Z INFO         | queryConfigs: Host EGL config 0x17 was not added
+2026-12-04T05:21:42.4567148Z INFO         | queryConfigs: Host EGL config 0x18 was not added
+2026-12-04T05:21:42.4567933Z INFO         | queryConfigs: Host EGL config 0x19 was not added
+2026-12-04T05:21:42.4568632Z INFO         | queryConfigs: Host EGL config 0x1a was not added
+2026-12-04T05:21:42.4569389Z INFO         | queryConfigs: Host EGL config 0x1b was not added
+2026-12-04T05:21:42.4570612Z INFO         | queryConfigs: Host EGL config 0x1c was not added
+2026-12-04T05:21:42.4571515Z INFO         | queryConfigs: Host EGL config 0x1d was not added
+2026-12-04T05:21:42.4572237Z INFO         | queryConfigs: Host EGL config 0x1e was not added
+2026-12-04T05:21:42.4573539Z INFO         | queryConfigs: Host EGL config 0x1f was not added
+2026-12-04T05:21:42.4574221Z INFO         | queryConfigs: Host EGL config 0x21 was not added
+2026-12-04T05:21:42.4575044Z INFO         | queryConfigs: Host EGL config 0x22 was not added
+2026-12-04T05:21:42.4575757Z INFO         | queryConfigs: Host EGL config 0x23 was not added
+2026-12-04T05:21:42.4576518Z INFO         | queryConfigs: Host EGL config 0x24 was not added
+2026-12-04T05:21:42.4577258Z INFO         | queryConfigs: Host EGL config 0x25 was not added
+2026-12-04T05:21:42.4578025Z INFO         | queryConfigs: Host EGL config 0x26 was not added
+2026-12-04T05:21:42.4578861Z INFO         | queryConfigs: Host EGL config 0x27 was not added
+2026-12-04T05:21:42.4579832Z INFO         | queryConfigs: Host EGL config 0x28 was not added
+2026-12-04T05:21:42.4580689Z INFO         | queryConfigs: Host EGL config 0x29 was not added
+2026-12-04T05:21:42.4581886Z INFO         | queryConfigs: Host EGL config 0x2a was not added
+2026-12-04T05:21:42.4582729Z INFO         | queryConfigs: Host EGL config 0x2b was not added
+2026-12-04T05:21:42.4583428Z INFO         | queryConfigs: Host EGL config 0x2c was not added
+2026-12-04T05:21:42.4584227Z INFO         | queryConfigs: Host EGL config 0x2d was not added
+2026-12-04T05:21:42.4584930Z INFO         | queryConfigs: Host EGL config 0x2e was not added
+2026-12-04T05:21:42.4585721Z INFO         | queryConfigs: Host EGL config 0x2f was not added
+2026-12-04T05:21:42.4586712Z INFO         | queryConfigs: Host EGL config 0x30 was not added
+2026-12-04T05:21:42.4587518Z INFO         | queryConfigs: Host EGL config 0x31 was not added
+2026-12-04T05:21:42.4588310Z INFO         | queryConfigs: Host EGL config 0x32 was not added
+2026-12-04T05:21:42.4589086Z INFO         | queryConfigs: Host EGL config 0x33 was not added
+2026-12-04T05:21:42.4589992Z INFO         | queryConfigs: Host EGL config 0x35 was not added
+2026-12-04T05:21:42.4590721Z INFO         | queryConfigs: Host EGL config 0x36 was not added
+2026-12-04T05:21:42.4591575Z INFO         | queryConfigs: Host EGL config 0x37 was not added
+2026-12-04T05:21:42.4592290Z INFO         | queryConfigs: Host EGL config 0x38 was not added
+2026-12-04T05:21:42.4593084Z INFO         | queryConfigs: Host EGL config 0x39 was not added
+2026-12-04T05:21:42.4593788Z INFO         | queryConfigs: Host EGL config 0x3a was not added
+2026-12-04T05:21:42.4594570Z INFO         | queryConfigs: Host EGL config 0x3b was not added
+2026-12-04T05:21:42.4595275Z INFO         | queryConfigs: Host EGL config 0x3c was not added
+2026-12-04T05:21:42.4596080Z INFO         | queryConfigs: Host EGL config 0x3d was not added
+2026-12-04T05:21:42.4596798Z INFO         | queryConfigs: Host EGL config 0x3f was not added
+2026-12-04T05:21:42.4597558Z INFO         | queryConfigs: Host EGL config 0x40 was not added
+2026-12-04T05:21:42.4598341Z INFO         | queryConfigs: Host EGL config 0x41 was not added
+2026-12-04T05:21:42.4599067Z INFO         | queryConfigs: Host EGL config 0x42 was not added
+2026-12-04T05:21:42.4599978Z INFO         | queryConfigs: Host EGL config 0x43 was not added
+2026-12-04T05:21:42.4600762Z INFO         | queryConfigs: Host EGL config 0x44 was not added
+2026-12-04T05:21:42.4601570Z INFO         | queryConfigs: Host EGL config 0x45 was not added
+2026-12-04T05:21:42.4602310Z INFO         | queryConfigs: Host EGL config 0x46 was not added
+2026-12-04T05:21:42.4603047Z INFO         | queryConfigs: Host EGL config 0x47 was not added
+2026-12-04T05:21:42.4603748Z INFO         | queryConfigs: Host EGL config 0x48 was not added
+2026-12-04T05:21:42.4604536Z INFO         | queryConfigs: Host EGL config 0x49 was not added
+2026-12-04T05:21:42.4605279Z INFO         | queryConfigs: Host EGL config 0x4a was not added
+2026-12-04T05:21:42.4606000Z INFO         | queryConfigs: Host EGL config 0x4b was not added
+2026-12-04T05:21:42.4606734Z INFO         | queryConfigs: Host EGL config 0x1 was not added
+2026-12-04T05:21:42.4607584Z INFO         | queryConfigs: Host EGL config 0x2 was not added
+2026-12-04T05:21:42.4608572Z INFO         | queryConfigs: Host EGL config 0x3 was not added
+2026-12-04T05:21:42.4609402Z INFO         | queryConfigs: Host EGL config 0x5 was not added
+2026-12-04T05:21:42.4610456Z INFO         | queryConfigs: Host EGL config 0x6 was not added
+2026-12-04T05:21:42.4611278Z INFO         | queryConfigs: Host EGL config 0x7 was not added
+2026-12-04T05:21:42.4612072Z INFO         | queryConfigs: Host EGL config 0x8 was not added
+2026-12-04T05:21:42.4612811Z INFO         | queryConfigs: Host EGL config 0xa was not added
+2026-12-04T05:21:42.4613605Z INFO         | queryConfigs: Host EGL config 0xb was not added
+2026-12-04T05:21:42.4614369Z INFO         | queryConfigs: Host EGL config 0xc was not added
+2026-12-04T05:21:42.4615155Z INFO         | queryConfigs: Host EGL config 0xd was not added
+2026-12-04T05:21:42.4615921Z INFO         | queryConfigs: Host EGL config 0xe was not added
+2026-12-04T05:21:42.4616917Z INFO         | queryConfigs: Host EGL config 0xf was not added
+2026-12-04T05:21:42.4647188Z INFO         | Initializing VkEmulation features:
+2026-12-04T05:21:42.4648091Z INFO         |     glInteropSupported: false
+2026-12-04T05:21:42.4648862Z INFO         |     useDeferredCommands: true
+2026-12-04T05:21:42.4649909Z INFO         |     createResourceWithRequirements: true
+2026-12-04T05:21:42.4650640Z INFO         |     useVulkanComposition: false
+2026-12-04T05:21:42.4651259Z INFO         |     useVulkanNativeSwapchain: false
+2026-12-04T05:21:42.4651844Z INFO         |     enable guestRenderDoc: false
+2026-12-04T05:21:42.4652376Z INFO         |     enable Ycbcr emulation: false
+2026-12-04T05:21:42.4652885Z INFO         |     guestVulkanOnly: false
+2026-12-04T05:21:42.4653408Z INFO         |     useDedicatedAllocations: false
+2026-12-04T05:21:42.4653931Z INFO         |     guestVulkanMaxApiVersion: 1.3.0
+2026-12-04T05:21:42.4654439Z INFO         |     enableProtectedMemoryEmulation: false
+2026-12-04T05:21:42.4655770Z INFO         |     VulkanDisableShaderFloatControls2: disabled ((vk_util::extensionSupported(mDeviceInfo.extensions, VK_KHR_SHADER_FLOAT_CONTROLS_2_EXTENSION_NAME) || mDeviceInfo.physdevProps.apiVersion >= VK_API_VERSION_1_4) && mDeviceInfo.physdevProps.vendorID == 0x1010)
+2026-12-04T05:21:42.4657709Z INFO         | Graphics Adapter Vendor Google (Google Inc.)
+2026-12-04T05:21:42.4658656Z INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (Google SwiftShader)
+2026-12-04T05:21:42.4659313Z INFO         | Graphics API Version OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)
+2026-12-04T05:21:42.4661575Z INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 
+2026-12-04T05:21:42.4663622Z INFO         | Graphics Device Extensions N/A
+2026-12-04T05:21:42.4664130Z INFO         | Disabling sparse binding feature support
+2026-12-04T05:21:42.4746890Z INFO         | Sending adb public key [QAAAABtrGL/tCOS9k2NzKBvkF9qmzMorJyn4sTVn9g5jXAjTn4FEEsTYqvup9oChTgXvkEBLg7itrlcm1yKlLK0P1y0WtdsfPV29PKqPOlLD0JN1AKWr3Wes5dYdK6hR4B+5iPmo2t8xnrQeCwpIjdqkKNuS2j5/o9mtEsRRsV1GXkUICJlu6kCsNW4f6xp2H14oNcnBDMUc8ApvFmU6RZ9N9NpDAGBWKleUXEGasOjRLem41Y4/v47eZ1Tnnzz9pqUY6EWL+laZAUj7EmvpkAS2wLnXq4SD0FgiWuCDfn43comFJ0plGTOA53ccO4XkcXbI7QgQPyxsA4SPFOBDgUqoyChXM2jV8iKVrc5aUvTo9nKtqNo1YmvimcH9uWQEi3E9AyZ24toleFYJ+Xwumkl11vcAKaxF42rhgcMel8naQ4hdlPr2g1iZdwlLy3DTynDK2E+XzHSOCbKUga4qPBSRLRbNnthNIhoHJjg+kDxokpIfY7TTZAm1vXpeHD3KfgpNW/TceyI+p7RXiVFUAljepELBJ6ryXlTaONadYHWMVYaM2uUJcuHbuqTzr/eNV0aIWj3ig2oz2sHhckknGOgCSXW96wxhA+ZFl9xLFhslRSiVMSCyDJ5ED2mXW4HaUwqnhE/qQx5yebIJc+cB3gCF9cCY0heBFa+FJftqe8QyWqlIj16LWgEAAQA= runner@unknown]
+2026-12-04T05:21:42.4753394Z INFO         | Userspace boot properties:
+2026-12-04T05:21:42.4754650Z INFO         |   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+2026-12-04T05:21:42.4755794Z INFO         |   androidboot.dalvik.vm.heapsize=576m
+2026-12-04T05:21:42.4756809Z INFO         |   androidboot.debug.hwui.renderer=skiagl
+2026-12-04T05:21:42.4757502Z INFO         |   androidboot.debug.sf.nobootanimation=1
+2026-12-04T05:21:42.4758190Z INFO         |   androidboot.hardware=ranchu
+2026-12-04T05:21:42.4758833Z INFO         |   androidboot.hardware.gltransport=pipe
+2026-12-04T05:21:42.4760195Z INFO         |   androidboot.hardware.vulkan=ranchu
+2026-12-04T05:21:42.4761206Z INFO         |   androidboot.logcat=*:V
+2026-12-04T05:21:42.4762041Z INFO         |   androidboot.opengles.version=196608
+2026-12-04T05:21:42.4762891Z INFO         |   androidboot.qemu=1
+2026-12-04T05:21:42.4768881Z INFO         |   androidboot.qemu.adb.pubkey=QAAAABtrGL/tCOS9k2NzKBvkF9qmzMorJyn4sTVn9g5jXAjTn4FEEsTYqvup9oChTgXvkEBLg7itrlcm1yKlLK0P1y0WtdsfPV29PKqPOlLD0JN1AKWr3Wes5dYdK6hR4B+5iPmo2t8xnrQeCwpIjdqkKNuS2j5/o9mtEsRRsV1GXkUICJlu6kCsNW4f6xp2H14oNcnBDMUc8ApvFmU6RZ9N9NpDAGBWKleUXEGasOjRLem41Y4/v47eZ1Tnnzz9pqUY6EWL+laZAUj7EmvpkAS2wLnXq4SD0FgiWuCDfn43comFJ0plGTOA53ccO4XkcXbI7QgQPyxsA4SPFOBDgUqoyChXM2jV8iKVrc5aUvTo9nKtqNo1YmvimcH9uWQEi3E9AyZ24toleFYJ+Xwumkl11vcAKaxF42rhgcMel8naQ4hdlPr2g1iZdwlLy3DTynDK2E+XzHSOCbKUga4qPBSRLRbNnthNIhoHJjg+kDxokpIfY7TTZAm1vXpeHD3KfgpNW/TceyI+p7RXiVFUAljepELBJ6ryXlTaONadYHWMVYaM2uUJcuHbuqTzr/eNV0aIWj3ig2oz2sHhckknGOgCSXW96wxhA+ZFl9xLFhslRSiVMSCyDJ5ED2mXW4HaUwqnhE/qQx5yebIJc+cB3gCF9cCY0heBFa+FJftqe8QyWqlIj16LWgEAAQA= runner@unknown
+2026-12-04T05:21:42.4775161Z INFO         |   androidboot.qemu.avd_name=test
+2026-12-04T05:21:42.4775933Z INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+2026-12-04T05:21:42.4776838Z INFO         |   androidboot.qemu.camera_protocol_ver=1
+2026-12-04T05:21:42.4777665Z INFO         |   androidboot.qemu.cpuvulkan.version=4206592
+2026-12-04T05:21:42.4778511Z INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+2026-12-04T05:21:42.4779324Z INFO         |   androidboot.qemu.gltransport.name=pipe
+2026-12-04T05:21:42.4780243Z INFO         |   androidboot.qemu.hwcodec.avcdec=2
+2026-12-04T05:21:42.4781008Z INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+2026-12-04T05:21:42.4781990Z INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+2026-12-04T05:21:42.4782914Z INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+2026-12-04T05:21:42.4783760Z INFO         |   androidboot.qemu.skin=1080x2400
+2026-12-04T05:21:42.4784446Z INFO         |   androidboot.qemu.virtiowifi=1
+2026-12-04T05:21:42.4785212Z INFO         |   androidboot.qemu.vsync=60
+2026-12-04T05:21:42.4785941Z INFO         |   androidboot.serialno=EMULATOR37X3X10X0
+2026-12-04T05:21:42.4786819Z INFO         |   androidboot.vbmeta.digest=6870d47908185477c4118b66807014437ecd69be5bcd84955b276c615afbfd34
+2026-12-04T05:21:42.4787846Z INFO         |   androidboot.vbmeta.hash_alg=sha256
+2026-12-04T05:21:42.4788529Z INFO         |   androidboot.vbmeta.size=6720
+2026-12-04T05:21:42.4789176Z INFO         |   androidboot.veritymode=enforcing
+2026-12-04T05:21:42.4963241Z WARNING: cannnot unmap ptr 0x7aaa67201000 as it is in the protected range from 0x7aa9c7200000 to 0x7aaa67400000
+2026-12-04T05:21:42.5276827Z INFO         | Monitoring duration of emulator setup.
+2026-12-04T05:21:43.5064441Z INFO         | Activated packet streamer for bluetooth emulation
+2026-12-04T05:21:43.5065605Z INFO         | Successfully initialized netsim WiFi
+2026-12-04T05:21:43.5118563Z INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+2026-12-04T05:21:43.5120326Z INFO         | setDisplayActiveConfig: id:0, 1080x2400
+2026-12-04T05:21:43.5121609Z INFO         | emulatorSetupEnvironment: Environment scene is not required
+2026-12-04T05:21:43.5199429Z USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+2026-12-04T05:21:43.5201879Z WARNING      | Failed to process .ini file /home/runner/.android/emu-update-last-check.ini for reading.
+2026-12-04T05:21:43.5588202Z WARNING      | Failed to process .ini file /home/runner/.android/emu-update-last-check.ini for reading.
+2026-12-04T05:21:51.8947166Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:21:51.8982193Z * daemon not running; starting now at tcp:5037
+2026-12-04T05:21:51.9705248Z * daemon started successfully
+2026-12-04T05:21:51.9706677Z adb: device offline
+2026-12-04T05:21:51.9710421Z The process '/usr/local/lib/android/sdk/platform-tools/adb' failed with exit code 1
+2026-12-04T05:21:53.9750186Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:21:53.9793920Z adb: device offline
+2026-12-04T05:21:53.9803897Z The process '/usr/local/lib/android/sdk/platform-tools/adb' failed with exit code 1
+2026-12-04T05:21:55.9851449Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:21:56.0038668Z 
+2026-12-04T05:21:58.0091942Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:21:58.0320718Z 
+2026-12-04T05:22:00.0392786Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:22:00.1124334Z 
+2026-12-04T05:22:02.1181810Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:22:02.1514453Z 
+2026-12-04T05:22:04.1621924Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:22:04.1857270Z 
+2026-12-04T05:22:06.1908370Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:22:06.2146735Z 
+2026-12-04T05:22:08.2204078Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:22:08.2398059Z 
+2026-12-04T05:22:08.9551918Z INFO         | Boot completed in 27027 ms
+2026-12-04T05:22:08.9555020Z INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+2026-12-04T05:22:10.2427625Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell getprop sys.boot_completed
+2026-12-04T05:22:10.2689228Z 1
+2026-12-04T05:22:10.2701162Z Emulator booted.
+2026-12-04T05:22:10.2727067Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell input keyevent 82
+2026-12-04T05:22:10.9161756Z Disabling animations.
+2026-12-04T05:22:10.9178288Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global window_animation_scale 0.0
+2026-12-04T05:22:10.9960237Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global transition_animation_scale 0.0
+2026-12-04T05:22:11.0431007Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global animator_duration_scale 0.0
+2026-12-04T05:22:11.0805215Z ##[endgroup]
+2026-12-04T05:22:11.0841046Z [command]/usr/bin/sh -c ./gradlew connectedDebugAndroidTest --no-parallel --max-workers=2 --stacktrace
+2026-12-04T05:22:12.1821735Z Starting a Gradle Daemon (subsequent builds will be faster)
+2026-12-04T05:22:12.6328045Z WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell cmd overlay enable-exclusive --user current --category com.android.phone.auto_generated_rro_vendor__
+2026-12-04T05:22:12.6335858Z --- com.android.phone.auto_generated_characteristics_rro
+2026-12-04T05:22:12.6337780Z 
+2026-12-04T05:22:12.6338918Z com.android.systemui
+2026-12-04T05:22:12.6340074Z --- com.android.systemui.emulation.pixel_3_xl
+2026-12-04T05:22:12.6341026Z --- com.android.systemui.emulation.pixel_4_xl
+2026-12-04T05:22:12.6341983Z --- com.android.systemui.emulation.pixel_fold
+2026-12-04T05:22:12.6343119Z --- com.android.systemui.emulation.pixel_3
+2026-12-04T05:22:12.6343905Z --- com.android.systemui.emulation.pixel_4
+2026-12-04T05:22:12.6344974Z --- com.android.systemui.emulation.pixel_5
+2026-12-04T05:22:12.6345731Z --- com.android.systemui.emulation.pixel_6
+2026-12-04T05:22:12.6346469Z --- com.android.systemui.emulation.pixel_7
+2026-12-04T05:22:12.6347163Z --- com.android.systemui.emulation.pixel_8
+2026-12-04T05:22:12.6347866Z --- com.android.systemui.emulation.pixel_3a_xl
+2026-12-04T05:22:12.6348541Z --- com.android.systemui.emulation.pixel_6_pro
+2026-12-04T05:22:12.6349264Z --- com.android.systemui.emulation.pixel_7_pro
+2026-12-04T05:22:12.6350072Z --- com.android.systemui.emulation.pixel_8_pro
+2026-12-04T05:22:12.6350775Z --- com.android.systemui.emulation.pixel_3a
+2026-12-04T05:22:12.6351511Z --- com.android.systemui.emulation.pixel_4a
+2026-12-04T05:22:12.6352792Z --- com.android.systemui.emulation.pixel_6a ' failed: '/system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6353833Z /system/bin/sh: com.android.systemui: inaccessible or not found
+2026-12-04T05:22:12.6354614Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6355278Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6355976Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6356586Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6357194Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6357904Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6358512Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6359138Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6364069Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6365815Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6366525Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6367166Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6367937Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6368582Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6369269Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6372522Z /system/bin/sh: ---: inaccessible or not found'
+2026-12-04T05:22:12.6428650Z WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell cmd overlay enable-exclusive --user 0 --category com.android.phone.auto_generated_rro_vendor__
+2026-12-04T05:22:12.6431353Z --- com.android.phone.auto_generated_characteristics_rro
+2026-12-04T05:22:12.6433113Z 
+2026-12-04T05:22:12.6434013Z com.android.systemui
+2026-12-04T05:22:12.6434743Z --- com.android.systemui.emulation.pixel_3_xl
+2026-12-04T05:22:12.6435725Z --- com.android.systemui.emulation.pixel_4_xl
+2026-12-04T05:22:12.6436530Z --- com.android.systemui.emulation.pixel_fold
+2026-12-04T05:22:12.6437222Z --- com.android.systemui.emulation.pixel_3
+2026-12-04T05:22:12.6437977Z --- com.android.systemui.emulation.pixel_4
+2026-12-04T05:22:12.6438743Z --- com.android.systemui.emulation.pixel_5
+2026-12-04T05:22:12.6439468Z --- com.android.systemui.emulation.pixel_6
+2026-12-04T05:22:12.6440365Z --- com.android.systemui.emulation.pixel_7
+2026-12-04T05:22:12.6441105Z --- com.android.systemui.emulation.pixel_8
+2026-12-04T05:22:12.6441872Z --- com.android.systemui.emulation.pixel_3a_xl
+2026-12-04T05:22:12.6442685Z --- com.android.systemui.emulation.pixel_6_pro
+2026-12-04T05:22:12.6443352Z --- com.android.systemui.emulation.pixel_7_pro
+2026-12-04T05:22:12.6443990Z --- com.android.systemui.emulation.pixel_8_pro
+2026-12-04T05:22:12.6444949Z --- com.android.systemui.emulation.pixel_3a
+2026-12-04T05:22:12.6445665Z --- com.android.systemui.emulation.pixel_4a
+2026-12-04T05:22:12.6446504Z --- com.android.systemui.emulation.pixel_6a ' failed: '/system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6447574Z /system/bin/sh: com.android.systemui: inaccessible or not found
+2026-12-04T05:22:12.6448293Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6449303Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6450179Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6450830Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6451499Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6452071Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6453237Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6453873Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6454557Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6455141Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6455766Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6456328Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6457007Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6457890Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6458547Z /system/bin/sh: ---: inaccessible or not found
+2026-12-04T05:22:12.6459127Z /system/bin/sh: ---: inaccessible or not found'
+2026-12-04T05:22:33.8742472Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:33.8771153Z This is a build performance and scalability issue.
+2026-12-04T05:22:33.8783488Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:33.8836920Z Run with --info for a stacktrace.
+2026-12-04T05:22:34.3745704Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:34.3801154Z This is a build performance and scalability issue.
+2026-12-04T05:22:34.3830815Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:34.3860785Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.1751738Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.1784856Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.1786017Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.1820852Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.1848772Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.1871133Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.1918025Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.1930661Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.1950962Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.1973153Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.2040574Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.2100747Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.2746702Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.2791286Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.2792211Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.2793020Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.4751838Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.4787801Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.4824241Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.4856625Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.4883468Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.4940865Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.4982526Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.5030594Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.5035805Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.5060911Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.5089209Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.5111090Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.5781131Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.5782417Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.5783349Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.5784136Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.6741417Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.6820811Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.6840948Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.6880720Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.6941013Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.6990789Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.6998475Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.7000020Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.8741386Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.8758145Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.8770969Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.8800801Z Run with --info for a stacktrace.
+2026-12-04T05:22:35.9773839Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:35.9790901Z This is a build performance and scalability issue.
+2026-12-04T05:22:35.9810655Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:35.9830688Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.0755315Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.0810032Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.0811937Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.0812877Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.0814016Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.0815186Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.0830929Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.0870954Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.2738623Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.2749420Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.2750671Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.2753946Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.3743573Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.3790977Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.3820742Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.3855373Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.4761303Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.4790966Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.4817743Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.4820801Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.5771149Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.5772326Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.5800986Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.5801918Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.6737927Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.6771360Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.6801293Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.6831295Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.6861141Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.6900726Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.6940568Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.6950532Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.8761271Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.8793093Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.8803539Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.8828020Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.8869328Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.8880705Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.8883011Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.8940604Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.9761248Z Configuration 'debugCompileClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.9801402Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.9871047Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:36.9887802Z Run with --info for a stacktrace.
+2026-12-04T05:22:36.9911038Z Configuration 'debugRuntimeClasspath' was resolved during configuration time.
+2026-12-04T05:22:36.9940652Z This is a build performance and scalability issue.
+2026-12-04T05:22:36.9960896Z See https://github.com/gradle/gradle/issues/2298
+2026-12-04T05:22:37.0202702Z Run with --info for a stacktrace.
+2026-12-04T05:22:37.8793181Z > Task :core:model:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-12-04T05:22:38.5777924Z > Task :core:model:processResources NO-SOURCE
+2026-12-04T05:22:38.5800796Z > Task :app:preBuild UP-TO-DATE
+2026-12-04T05:22:38.5830397Z > Task :app:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:38.6750958Z > Task :app:generateDebugBuildConfig
+2026-12-04T05:22:38.6790871Z > Task :app:generateDebugResources
+2026-12-04T05:22:40.0740971Z 
+2026-12-04T05:22:40.0794949Z > Task :app:prepareLibraryDefinitionsDebug
+2026-12-04T05:22:40.0825140Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:22:40.0851491Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:22:40.0893386Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:22:40.0906915Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:22:40.0941212Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:22:40.0976024Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:22:40.1021549Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:22:40.1080726Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:22:40.2790338Z 
+2026-12-04T05:22:40.2812226Z > Task :app:packageDebugResources
+2026-12-04T05:22:40.2962770Z > Task :core:common:preBuild UP-TO-DATE
+2026-12-04T05:22:40.2968958Z > Task :core:common:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.2970016Z > Task :core:common:processDebugNavigationResources
+2026-12-04T05:22:40.2970883Z > Task :core:data:preBuild UP-TO-DATE
+2026-12-04T05:22:40.2971566Z > Task :core:data:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.2972304Z > Task :core:data:processDebugNavigationResources
+2026-12-04T05:22:40.3769053Z > Task :core:database:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3770009Z > Task :core:database:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3770716Z > Task :core:database:processDebugNavigationResources
+2026-12-04T05:22:40.3771258Z > Task :core:datastore:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3771779Z > Task :core:datastore:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3772339Z > Task :core:datastore:processDebugNavigationResources
+2026-12-04T05:22:40.3772868Z > Task :core:domain:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3773594Z > Task :core:domain:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3774133Z > Task :core:domain:processDebugNavigationResources
+2026-12-04T05:22:40.3774648Z > Task :core:media:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3775133Z > Task :core:media:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3775714Z > Task :core:media:processDebugNavigationResources
+2026-12-04T05:22:40.3776216Z > Task :core:ui:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3776682Z > Task :core:ui:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3777265Z > Task :core:ui:processDebugNavigationResources
+2026-12-04T05:22:40.3778641Z > Task :feature:network:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3779154Z > Task :feature:network:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3780303Z > Task :feature:network:processDebugNavigationResources
+2026-12-04T05:22:40.3780845Z > Task :feature:player:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3781343Z > Task :feature:player:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3781890Z > Task :feature:player:processDebugNavigationResources
+2026-12-04T05:22:40.3782438Z > Task :feature:playlist:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3782958Z > Task :feature:playlist:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3783514Z > Task :feature:playlist:processDebugNavigationResources
+2026-12-04T05:22:40.3784055Z > Task :feature:settings:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3784558Z > Task :feature:settings:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3785102Z > Task :feature:settings:processDebugNavigationResources
+2026-12-04T05:22:40.3785714Z > Task :feature:videopicker:preBuild UP-TO-DATE
+2026-12-04T05:22:40.3786249Z > Task :feature:videopicker:preDebugBuild UP-TO-DATE
+2026-12-04T05:22:40.3786814Z > Task :feature:videopicker:processDebugNavigationResources
+2026-12-04T05:22:40.9761041Z > Task :app:processDebugNavigationResources
+2026-12-04T05:22:42.5746369Z > Task :app:parseDebugLocalResources
+2026-12-04T05:22:42.6770827Z > Task :app:generateDebugRFile
+2026-12-04T05:22:42.6791159Z > Task :core:common:generateDebugResources
+2026-12-04T05:22:42.8750590Z 
+2026-12-04T05:22:42.8820975Z > Task :core:common:prepareLibraryDefinitionsDebug
+2026-12-04T05:22:42.8875805Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:22:42.8911471Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:22:42.8961239Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:22:42.9006999Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:22:42.9758538Z 
+2026-12-04T05:22:42.9780963Z > Task :core:common:packageDebugResources
+2026-12-04T05:22:42.9810915Z > Task :core:common:parseDebugLocalResources
+2026-12-04T05:22:43.0746692Z > Task :core:common:generateDebugRFile
+2026-12-04T05:22:52.1745215Z 
+2026-12-04T05:22:52.1746226Z > Task :core:common:compileDebugKotlin
+2026-12-04T05:22:52.1748004Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:22:52.1749486Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:22:52.8763238Z 
+2026-12-04T05:22:52.8791486Z > Task :core:model:compileKotlin
+2026-12-04T05:22:52.8796379Z > Task :core:model:compileJava NO-SOURCE
+2026-12-04T05:22:52.8821316Z > Task :core:model:classes UP-TO-DATE
+2026-12-04T05:22:52.8822369Z > Task :core:common:javaPreCompileDebug
+2026-12-04T05:22:52.9739164Z > Task :core:model:jar
+2026-12-04T05:22:53.0742060Z > Task :core:common:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:22:53.0744162Z > Task :core:common:bundleLibCompileToJarDebug
+2026-12-04T05:22:53.0744800Z > Task :core:data:generateDebugResources
+2026-12-04T05:22:53.3753554Z 
+2026-12-04T05:22:53.3756812Z > Task :core:data:prepareLibraryDefinitionsDebug
+2026-12-04T05:22:53.3781977Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:22:53.3811606Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:22:53.3841445Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:22:53.3871484Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:22:53.3874199Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:22:53.3901169Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:22:53.3931437Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:22:53.3960742Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:22:53.3990083Z 
+2026-12-04T05:22:53.3990621Z > Task :core:data:packageDebugResources
+2026-12-04T05:22:53.4738720Z > Task :core:data:parseDebugLocalResources
+2026-12-04T05:22:53.4767397Z > Task :core:data:generateDebugRFile
+2026-12-04T05:22:53.4794280Z > Task :core:database:generateDebugResources
+2026-12-04T05:22:53.5739876Z 
+2026-12-04T05:22:53.5765575Z > Task :core:database:prepareLibraryDefinitionsDebug
+2026-12-04T05:22:53.5811489Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:22:53.5828715Z 
+2026-12-04T05:22:53.5860501Z > Task :core:database:packageDebugResources
+2026-12-04T05:22:53.5888095Z > Task :core:database:parseDebugLocalResources
+2026-12-04T05:22:53.5912108Z > Task :core:database:generateDebugRFile
+2026-12-04T05:22:57.1741090Z > Task :core:database:javaPreCompileDebug
+2026-12-04T05:22:57.2753307Z > Task :core:datastore:generateDebugResources
+2026-12-04T05:22:57.3737714Z 
+2026-12-04T05:22:57.3761477Z > Task :core:datastore:prepareLibraryDefinitionsDebug
+2026-12-04T05:22:57.3792087Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:22:57.3821818Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:22:57.3842411Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:22:57.3860930Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:22:57.3874900Z 
+2026-12-04T05:22:57.3903153Z > Task :core:datastore:packageDebugResources
+2026-12-04T05:22:57.3904157Z > Task :core:datastore:parseDebugLocalResources
+2026-12-04T05:22:57.3906360Z > Task :core:datastore:generateDebugRFile
+2026-12-04T05:23:00.5740766Z 
+2026-12-04T05:23:00.5751141Z > Task :core:datastore:compileDebugKotlin
+2026-12-04T05:23:00.5782278Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:23:00.5811101Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:23:00.8740660Z 
+2026-12-04T05:23:00.8744519Z > Task :core:datastore:javaPreCompileDebug
+2026-12-04T05:23:00.8745511Z > Task :core:datastore:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:23:00.8746879Z > Task :core:datastore:bundleLibCompileToJarDebug
+2026-12-04T05:23:00.8747597Z > Task :core:media:generateDebugResources
+2026-12-04T05:23:01.1734778Z 
+2026-12-04T05:23:01.1745039Z > Task :core:media:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:01.1774086Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:01.1808169Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:01.1841129Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:01.1873820Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:01.1903161Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:01.1924407Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:01.1961085Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:01.2031490Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:01.2070106Z 
+2026-12-04T05:23:01.2100386Z > Task :core:media:packageDebugResources
+2026-12-04T05:23:01.2101073Z > Task :core:media:parseDebugLocalResources
+2026-12-04T05:23:01.2153502Z > Task :core:media:generateDebugRFile
+2026-12-04T05:23:01.2184964Z > Task :core:media:javaPreCompileDebug
+2026-12-04T05:23:01.2801267Z > Task :core:data:javaPreCompileDebug
+2026-12-04T05:23:01.2802186Z > Task :core:ui:generateDebugResources
+2026-12-04T05:23:01.4745507Z 
+2026-12-04T05:23:01.4800847Z > Task :core:ui:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:01.4802596Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:01.4856267Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:01.4881468Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:01.4883756Z --> `The Apache License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:02.4738905Z 
+2026-12-04T05:23:02.4780979Z > Task :core:ui:packageDebugResources
+2026-12-04T05:23:02.5737168Z > Task :core:ui:parseDebugLocalResources
+2026-12-04T05:23:02.6752311Z > Task :core:ui:generateDebugRFile
+2026-12-04T05:23:07.8780997Z > Task :core:database:kspDebugKotlin
+2026-12-04T05:23:12.9755209Z > Task :core:ui:compileDebugKotlin
+2026-12-04T05:23:12.9790362Z > Task :core:ui:javaPreCompileDebug
+2026-12-04T05:23:12.9850627Z > Task :core:ui:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:23:12.9917056Z > Task :core:ui:bundleLibCompileToJarDebug
+2026-12-04T05:23:12.9960502Z 
+2026-12-04T05:23:13.0010604Z > Task :core:database:compileDebugKotlin
+2026-12-04T05:23:13.0052092Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:23:13.0099778Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:23:13.0780272Z 
+2026-12-04T05:23:13.0815451Z > Task :feature:network:generateDebugResources
+2026-12-04T05:23:13.3744981Z 
+2026-12-04T05:23:13.3746241Z > Task :feature:network:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:13.3748333Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:13.3751220Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:13.3781283Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:13.3803499Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:13.3805975Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:13.3808242Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:13.3810211Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:13.3811816Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:13.3812701Z 
+2026-12-04T05:23:13.3812999Z > Task :core:database:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:23:13.3814197Z > Task :core:database:bundleLibCompileToJarDebug
+2026-12-04T05:23:13.3814785Z > Task :feature:network:packageDebugResources
+2026-12-04T05:23:13.5755886Z > Task :feature:network:parseDebugLocalResources
+2026-12-04T05:23:13.5778697Z > Task :feature:network:generateDebugRFile
+2026-12-04T05:23:13.5801646Z > Task :feature:network:javaPreCompileDebug
+2026-12-04T05:23:13.5825702Z > Task :core:domain:generateDebugResources
+2026-12-04T05:23:13.8770301Z 
+2026-12-04T05:23:13.8793714Z > Task :core:domain:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:13.8831830Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:13.8891327Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:13.8931473Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:13.8933969Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:13.8961257Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:13.8995070Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:13.9031755Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:13.9083050Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:13.9084017Z 
+2026-12-04T05:23:13.9124049Z > Task :core:domain:packageDebugResources
+2026-12-04T05:23:13.9745700Z > Task :core:domain:parseDebugLocalResources
+2026-12-04T05:23:13.9780465Z > Task :core:domain:generateDebugRFile
+2026-12-04T05:23:13.9810364Z > Task :core:domain:javaPreCompileDebug
+2026-12-04T05:23:14.2771271Z > Task :feature:player:dataBindingMergeDependencyArtifactsDebug
+2026-12-04T05:23:14.2800819Z > Task :feature:player:generateDebugResources
+2026-12-04T05:23:14.7780432Z 
+2026-12-04T05:23:14.7840896Z > Task :feature:player:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:14.7849856Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:14.7853243Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:14.7855829Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:14.7858257Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:14.7860683Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:14.7862720Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:14.7864664Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:14.7866435Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:14.8739164Z 
+2026-12-04T05:23:14.8782222Z > Task :feature:player:packageDebugResources
+2026-12-04T05:23:14.8830834Z > Task :feature:player:parseDebugLocalResources
+2026-12-04T05:23:15.2781124Z > Task :feature:player:dataBindingGenBaseClassesDebug
+2026-12-04T05:23:15.2830606Z > Task :feature:player:generateDebugRFile
+2026-12-04T05:23:15.2890308Z > Task :feature:player:javaPreCompileDebug
+2026-12-04T05:23:15.2950522Z > Task :feature:playlist:generateDebugResources
+2026-12-04T05:23:15.8741700Z 
+2026-12-04T05:23:15.8757148Z > Task :feature:playlist:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:15.8781846Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:15.8811785Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:15.8815325Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:15.8840104Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:15.8843738Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:15.8845723Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:15.8847507Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:15.8849235Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:15.9739795Z 
+2026-12-04T05:23:15.9782225Z > Task :feature:playlist:packageDebugResources
+2026-12-04T05:23:15.9791774Z > Task :feature:playlist:parseDebugLocalResources
+2026-12-04T05:23:16.0740941Z > Task :feature:playlist:generateDebugRFile
+2026-12-04T05:23:16.0805095Z > Task :feature:playlist:javaPreCompileDebug
+2026-12-04T05:23:16.0854153Z > Task :feature:settings:generateDebugResources
+2026-12-04T05:23:16.5742196Z 
+2026-12-04T05:23:16.5751216Z > Task :feature:settings:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:16.5781864Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:16.5801388Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:16.5841340Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:16.5844276Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:16.5871623Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:16.5901128Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:16.5905847Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:16.5955465Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:16.5980078Z 
+2026-12-04T05:23:16.5984806Z > Task :feature:settings:packageDebugResources
+2026-12-04T05:23:16.6765744Z > Task :feature:settings:parseDebugLocalResources
+2026-12-04T05:23:16.6813017Z > Task :feature:settings:generateDebugRFile
+2026-12-04T05:23:16.6823535Z > Task :feature:settings:javaPreCompileDebug
+2026-12-04T05:23:16.6850535Z > Task :feature:videopicker:generateDebugResources
+2026-12-04T05:23:17.1790217Z 
+2026-12-04T05:23:17.1841812Z > Task :feature:videopicker:prepareLibraryDefinitionsDebug
+2026-12-04T05:23:17.1866873Z --> `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU LESSER GENERAL PUBLIC LICENSE, version 3 (LGPL-3.0)` and `hash`: `0e9655b6ff46a8ad5666c39e61a812f6`
+2026-12-04T05:23:17.1909860Z --> `Mozilla Public License Version 1.1` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Mozilla Public License Version 1.1` and `hash`: `23273f013ecc3f7b5434bfc7d0726b32`
+2026-12-04T05:23:17.1951100Z --> `Bouncy Castle Licence` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `Bouncy Castle Licence` and `hash`: `73252b46f36df25ef51a7994de439aea`
+2026-12-04T05:23:17.1983768Z --> `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GENERAL PUBLIC LICENSE, version 3 (GPL-3.0)` and `hash`: `862f3d8cfe3ca8891eac913c7d3de690`
+2026-12-04T05:23:17.1991557Z --> `The Apache Software License, Version 2.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `The Apache Software License, Version 2.0` and `hash`: `Apache-2.0`
+2026-12-04T05:23:17.2021006Z --> `BSD-3-Clause` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `BSD-3-Clause` and `hash`: `BSD-3-Clause`
+2026-12-04T05:23:17.2048417Z --> `GNU General Public License v3.0` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `GNU General Public License v3.0` and `hash`: `GPL-3.0-only`
+2026-12-04T05:23:17.2080774Z --> `MIT` does not contain the license text and configuration is in OFFLINE MODE. Please provide manually with `name`: `MIT` and `hash`: `MIT`
+2026-12-04T05:23:17.2108329Z 
+2026-12-04T05:23:17.2108898Z > Task :feature:videopicker:packageDebugResources
+2026-12-04T05:23:17.2140973Z > Task :feature:videopicker:parseDebugLocalResources
+2026-12-04T05:23:17.2781428Z > Task :feature:videopicker:generateDebugRFile
+2026-12-04T05:23:17.2811059Z > Task :feature:videopicker:javaPreCompileDebug
+2026-12-04T05:23:17.2826663Z > Task :app:javaPreCompileDebug
+2026-12-04T05:23:17.2880908Z > Task :core:common:writeDebugAarMetadata
+2026-12-04T05:23:17.2973761Z > Task :core:data:writeDebugAarMetadata
+2026-12-04T05:23:17.3005648Z > Task :core:database:writeDebugAarMetadata
+2026-12-04T05:23:17.3060765Z > Task :core:datastore:writeDebugAarMetadata
+2026-12-04T05:23:17.3770996Z > Task :core:domain:writeDebugAarMetadata
+2026-12-04T05:23:17.3814263Z > Task :core:media:writeDebugAarMetadata
+2026-12-04T05:23:17.3850492Z > Task :core:ui:writeDebugAarMetadata
+2026-12-04T05:23:17.3900577Z > Task :feature:network:writeDebugAarMetadata
+2026-12-04T05:23:17.3950445Z > Task :feature:player:writeDebugAarMetadata
+2026-12-04T05:23:17.4010531Z > Task :feature:playlist:writeDebugAarMetadata
+2026-12-04T05:23:17.4030450Z > Task :feature:settings:writeDebugAarMetadata
+2026-12-04T05:23:17.4070460Z > Task :feature:videopicker:writeDebugAarMetadata
+2026-12-04T05:23:17.6775542Z > Task :app:checkDebugAarMetadata
+2026-12-04T05:23:17.7798297Z > Task :app:mapDebugSourceSetPaths
+2026-12-04T05:23:17.7847008Z > Task :app:compileDebugNavigationResources
+2026-12-04T05:23:24.2750169Z 
+2026-12-04T05:23:24.2800814Z > Task :core:media:compileDebugKotlin
+2026-12-04T05:23:24.2842186Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:23:24.2871221Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:23:24.8740345Z 
+2026-12-04T05:23:24.8770977Z > Task :core:media:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:23:25.2761352Z > Task :core:media:bundleLibCompileToJarDebug
+2026-12-04T05:23:25.5769148Z > Task :app:mergeDebugResources
+2026-12-04T05:23:25.6761367Z > Task :app:createDebugCompatibleScreenManifests
+2026-12-04T05:23:25.6838752Z > Task :app:extractDeepLinksDebug
+2026-12-04T05:23:25.6910520Z > Task :core:common:extractDeepLinksDebug
+2026-12-04T05:23:25.8744813Z > Task :core:common:processDebugManifest
+2026-12-04T05:23:25.8780727Z > Task :core:data:extractDeepLinksDebug
+2026-12-04T05:23:25.8781682Z > Task :core:data:processDebugManifest
+2026-12-04T05:23:25.8810518Z > Task :core:database:extractDeepLinksDebug
+2026-12-04T05:23:25.9757217Z > Task :core:database:processDebugManifest
+2026-12-04T05:23:25.9763975Z > Task :core:datastore:extractDeepLinksDebug
+2026-12-04T05:23:25.9765139Z > Task :core:datastore:processDebugManifest
+2026-12-04T05:23:25.9765804Z > Task :core:domain:extractDeepLinksDebug
+2026-12-04T05:23:26.0790677Z > Task :core:domain:processDebugManifest
+2026-12-04T05:23:26.0820445Z > Task :core:media:extractDeepLinksDebug
+2026-12-04T05:23:26.0850343Z > Task :core:media:processDebugManifest
+2026-12-04T05:23:26.0880442Z > Task :core:ui:extractDeepLinksDebug
+2026-12-04T05:23:26.0961539Z > Task :core:ui:processDebugManifest
+2026-12-04T05:23:26.1039003Z > Task :feature:network:extractDeepLinksDebug
+2026-12-04T05:23:26.1767526Z > Task :feature:network:processDebugManifest
+2026-12-04T05:23:26.1840603Z > Task :feature:player:extractDeepLinksDebug
+2026-12-04T05:23:26.3756922Z > Task :feature:player:processDebugManifest
+2026-12-04T05:23:26.3798931Z > Task :feature:playlist:extractDeepLinksDebug
+2026-12-04T05:23:26.4760819Z > Task :feature:playlist:processDebugManifest
+2026-12-04T05:23:26.4791071Z > Task :feature:settings:extractDeepLinksDebug
+2026-12-04T05:23:26.4822400Z > Task :feature:settings:processDebugManifest
+2026-12-04T05:23:26.4845056Z > Task :feature:videopicker:extractDeepLinksDebug
+2026-12-04T05:23:26.4871019Z > Task :feature:videopicker:processDebugManifest
+2026-12-04T05:23:26.9760812Z > Task :app:processDebugMainManifest
+2026-12-04T05:23:27.3751069Z > Task :app:processDebugManifest
+2026-12-04T05:23:27.4742239Z > Task :app:processDebugManifestForPackage
+2026-12-04T05:23:27.4759213Z > Task :core:common:mapDebugSourceSetPaths
+2026-12-04T05:23:27.5770947Z > Task :core:common:compileDebugLibraryResources
+2026-12-04T05:23:27.5793084Z > Task :core:data:mapDebugSourceSetPaths
+2026-12-04T05:23:27.5830557Z > Task :core:data:compileDebugLibraryResources
+2026-12-04T05:23:27.5857990Z > Task :core:database:mapDebugSourceSetPaths
+2026-12-04T05:23:27.5910459Z > Task :core:database:compileDebugLibraryResources
+2026-12-04T05:23:27.5944739Z > Task :core:datastore:mapDebugSourceSetPaths
+2026-12-04T05:23:27.6760919Z > Task :core:datastore:compileDebugLibraryResources
+2026-12-04T05:23:27.6790578Z > Task :core:domain:mapDebugSourceSetPaths
+2026-12-04T05:23:27.6850458Z > Task :core:domain:compileDebugLibraryResources
+2026-12-04T05:23:27.6934349Z > Task :core:media:mapDebugSourceSetPaths
+2026-12-04T05:23:27.7000345Z > Task :core:media:compileDebugLibraryResources
+2026-12-04T05:23:27.7750703Z > Task :core:ui:mapDebugSourceSetPaths
+2026-12-04T05:23:27.8740910Z > Task :core:ui:compileDebugLibraryResources
+2026-12-04T05:23:27.8776967Z > Task :feature:network:mapDebugSourceSetPaths
+2026-12-04T05:23:27.9771221Z > Task :feature:network:compileDebugLibraryResources
+2026-12-04T05:23:27.9796659Z > Task :feature:player:mapDebugSourceSetPaths
+2026-12-04T05:23:27.9798834Z > Task :feature:player:compileDebugLibraryResources
+2026-12-04T05:23:27.9830799Z > Task :feature:playlist:mapDebugSourceSetPaths
+2026-12-04T05:23:27.9840493Z > Task :feature:playlist:compileDebugLibraryResources
+2026-12-04T05:23:28.0746462Z > Task :feature:settings:mapDebugSourceSetPaths
+2026-12-04T05:23:28.0760747Z > Task :feature:settings:compileDebugLibraryResources
+2026-12-04T05:23:28.0792491Z > Task :feature:videopicker:mapDebugSourceSetPaths
+2026-12-04T05:23:28.0820760Z > Task :feature:videopicker:compileDebugLibraryResources
+2026-12-04T05:23:29.2736420Z 
+2026-12-04T05:23:29.2743169Z > Task :core:data:compileDebugKotlin
+2026-12-04T05:23:29.2776618Z w: Koin compiler plugin: Kotlin 2.4.21 is newer than the newest verified version (2.4.20) — proceeding with the 2.4.20 adapter. If compilation fails, check for a koin-compiler-plugin update. Verified versions: 2.3.20, 2.4.0, 2.4.10, 2.4.20.
+2026-12-04T05:23:29.2796223Z w: [Koin] compile-safety validation skipped — no Koin entry point in this compilation.
+2026-12-04T05:23:29.4740179Z 
+2026-12-04T05:23:29.4770989Z > Task :core:data:compileDebugJavaWithJavac NO-SOURCE
+2026-12-04T05:23:29.4772109Z > Task :core:data:bundleLibCompileToJarDebug
+2026-12-04T05:23:30.2872094Z ##[error]The operation was canceled.
+2026-12-04T05:23:30.3054374Z ##[group]Run actions/upload-artifact@v7
+2026-12-04T05:23:30.3054899Z with:
+2026-12-04T05:23:30.3055282Z   name: instrumentation-reports
+2026-12-04T05:23:30.3056024Z   path: **/build/reports/androidTests
+**/build/outputs/androidTest-results
+!node_modules/**
+
+2026-12-04T05:23:30.3056760Z   if-no-files-found: ignore
+2026-12-04T05:23:30.3057203Z   compression-level: 6
+2026-12-04T05:23:30.3057618Z   overwrite: false
+2026-12-04T05:23:30.3058022Z   include-hidden-files: false
+2026-12-04T05:23:30.3058465Z   archive: true
+2026-12-04T05:23:30.3058841Z env:
+2026-12-04T05:23:30.3059371Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:23:30.3090979Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-04T05:23:30.3091726Z   MAVEN_ARGS: -ntp
+2026-12-04T05:23:30.3092297Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-04T05:23:30.3092917Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-04T05:23:30.3093588Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-04T05:23:30.3094459Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-04T05:23:30.3095318Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-04T05:23:30.3095936Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-04T05:23:30.3096483Z   ANDROID_AVD_HOME: /home/runner/.android/avd
+2026-12-04T05:23:30.3096995Z ##[endgroup]
+2026-12-04T05:23:32.5831740Z No files were found with the provided path: **/build/reports/androidTests
+2026-12-04T05:23:32.5850996Z **/build/outputs/androidTest-results
+2026-12-04T05:23:32.5861035Z !node_modules/**. No artifacts will be uploaded.
+2026-12-04T05:23:32.6171694Z Post job cleanup.
+2026-12-04T05:23:32.8925875Z Post job cleanup.
+2026-12-04T05:23:33.0885427Z [command]/usr/bin/git version
+2026-12-04T05:23:33.1036022Z git version 2.56.1
+2026-12-04T05:23:33.1210980Z Temporarily overriding HOME='/home/runner/work/_temp/0ce54588-7a94-4e11-9c91-d2d37e4ac6bc' before making global git config changes
+2026-12-04T05:23:33.1237759Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-04T05:23:33.1260741Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PlayerYou/PlayerYou
+2026-12-04T05:23:33.1321560Z Removing SSH command configuration
+2026-12-04T05:23:33.1350695Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-04T05:23:33.1491160Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-04T05:23:33.2620304Z Removing HTTP extra header
+2026-12-04T05:23:33.2654215Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-04T05:23:33.2765953Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-04T05:23:33.3570515Z Removing includeIf entries pointing to credentials config files
+2026-12-04T05:23:33.3591701Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-04T05:23:33.3640483Z includeif.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git.path
+2026-12-04T05:23:33.3720596Z includeif.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git/worktrees/*.path
+2026-12-04T05:23:33.3721400Z includeif.gitdir:/github/workspace/.git.path
+2026-12-04T05:23:33.3754922Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-04T05:23:33.3871737Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git.path
+2026-12-04T05:23:33.3900673Z /home/runner/work/_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:23:33.3988507Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-999511e6\-f7c9\-421f\-a508\-2a6bce1dc12a\.config
+2026-12-04T05:23:33.4151521Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git/worktrees/*.path
+2026-12-04T05:23:33.4212773Z /home/runner/work/_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:23:33.4361224Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/PlayerYou/PlayerYou/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-999511e6\-f7c9\-421f\-a508\-2a6bce1dc12a\.config
+2026-12-04T05:23:33.4447683Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-04T05:23:33.4448912Z /github/runner_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:23:33.4540706Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-999511e6\-f7c9\-421f\-a508\-2a6bce1dc12a\.config
+2026-12-04T05:23:33.4602227Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-04T05:23:33.4615695Z /github/runner_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config
+2026-12-04T05:23:33.4692773Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-999511e6\-f7c9\-421f\-a508\-2a6bce1dc12a\.config
+2026-12-04T05:23:33.4780942Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-04T05:23:33.5658677Z Removing credentials config '/home/runner/work/_temp/git-credentials-999511e6-f7c9-421f-a508-2a6bce1dc12a.config'
+2026-12-04T05:23:33.6038964Z Cleaning up orphan processes
+2026-12-04T05:23:33.7082956Z Terminate orphan process: pid (2962) (qemu-system-x86_64-headless)
+2026-12-04T05:23:33.7335412Z Terminate orphan process: pid (2966) (crashpad_handler)
+2026-12-04T05:23:33.7584009Z Terminate orphan process: pid (3029) (netsimd)
+2026-12-04T05:23:33.7864955Z Terminate orphan process: pid (3093) (adb)
+2026-12-04T05:23:33.8111913Z Terminate orphan process: pid (3162) (sh)
+2026-12-04T05:23:33.8254854Z Terminate orphan process: pid (3163) (java)
+2026-12-04T05:23:33.8546370Z Terminate orphan process: pid (3303) (java)
+2026-12-04T05:23:33.8771174Z Terminate orphan process: pid (3454) (java)
+2026-12-04T05:23:33.8994366Z Terminate orphan process: pid (3580) (aapt2)
