@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
@@ -272,6 +273,7 @@ class MainActivity : FragmentActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun NavigationLayout(
     modifier: Modifier = Modifier,
@@ -286,8 +288,15 @@ fun NavigationLayout(
     var railWidth by remember(density) { mutableStateOf(0.dp) }
     val contentFocusRequester = remember { FocusRequester() }
     val fabFocusRequester = remember { FocusRequester() }
-    val showNavRail = windowSizeClass.isWidthAtLeastBreakpoint(
-        WindowSizeClass.WIDTH_DP_MEDIUM_LOWER_BOUND,
+    val showNavRail =
+        !windowSizeClass.isHeightAtLeastBreakpoint(
+            WindowSizeClass.HEIGHT_DP_MEDIUM_LOWER_BOUND,
+        ) ||
+            windowSizeClass.isWidthAtLeastBreakpoint(
+                WindowSizeClass.WIDTH_DP_MEDIUM_LOWER_BOUND,
+            )
+    val expandNavRail = windowSizeClass.isWidthAtLeastBreakpoint(
+        WindowSizeClass.WIDTH_DP_LARGE_LOWER_BOUND,
     )
     val showNavigation =
         state.currentStack.lastOrNull()?.let { state.topLevelContentKeys.contains(element = it) } ==
@@ -297,6 +306,7 @@ fun NavigationLayout(
     )
     var displayedFabState by remember { mutableStateOf<TopLevelFabState?>(value = null) }
     LaunchedEffect(key1 = selectedFabState) { selectedFabState?.let { displayedFabState = it } }
+    val motionScheme = MaterialTheme.motionScheme
 
     Box(modifier = Modifier.fillMaxSize()) {
         Scaffold(
@@ -304,8 +314,10 @@ fun NavigationLayout(
             bottomBar = {
                 AnimatedVisibility(
                     visible = showNavigation && showBottomBar,
-                    enter = fadeIn() + slideInVertically { it },
-                    exit = fadeOut() + slideOutVertically { it },
+                    enter = fadeIn(animationSpec = motionScheme.defaultEffectsSpec()) +
+                        slideInVertically(animationSpec = motionScheme.defaultSpatialSpec()) { it },
+                    exit = fadeOut(animationSpec = motionScheme.fastEffectsSpec()) +
+                        slideOutVertically(animationSpec = motionScheme.fastSpatialSpec()) { it },
                 ) {
                     NextNavigationBar(
                         state = state,
@@ -350,11 +362,20 @@ fun NavigationLayout(
         )
         AnimatedVisibility(
             visible = showNavRail && showNavigation,
-            enter = fadeIn() + expandHorizontally(expandFrom = Alignment.Start),
-            exit = fadeOut() + shrinkHorizontally(shrinkTowards = Alignment.Start),
+            enter = fadeIn(animationSpec = motionScheme.defaultEffectsSpec()) +
+                expandHorizontally(
+                    animationSpec = motionScheme.defaultSpatialSpec(),
+                    expandFrom = Alignment.Start,
+                ),
+            exit = fadeOut(animationSpec = motionScheme.fastEffectsSpec()) +
+                shrinkHorizontally(
+                    animationSpec = motionScheme.fastSpatialSpec(),
+                    shrinkTowards = Alignment.Start,
+                ),
         ) {
             NextNavigationRail(
                 state = state,
+                expanded = expandNavRail,
                 modifier = Modifier.onSizeChanged {
                     railWidth =
                         with(receiver = density) { it.width.toDp() }

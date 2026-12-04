@@ -21,7 +21,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -69,6 +68,7 @@ import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
 import kotlinx.coroutines.launch
 
 private const val GITHUB_URL = "https://github.com/anilbeesetti/nextplayer"
+private const val PINGOGRAM_GITHUB_URL = "https://github.com/kyra-labs/pingogram-android"
 private const val GITHUB_SPONSORS_URL = "https://github.com/sponsors/anilbeesetti"
 private const val KOFI_URL = "https://ko-fi.com/anilbeesetti"
 private const val PAYPAL_URL = "https://paypal.me/AnilBeesetti"
@@ -138,6 +138,24 @@ private fun AboutPreferencesScreenContent(
                 },
                 onLibrariesClick = { onAction(AboutPreferencesAction.OpenLibraries) },
             )
+            ListSectionTitle(text = stringResource(id = R.string.credits))
+            Column(
+                verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
+            ) {
+                ClickablePreferenceItem(
+                    title = stringResource(id = R.string.ui_inspiration_pingogram),
+                    description = stringResource(id = R.string.ui_inspiration_pingogram_desc),
+                    icon = NextIcons.Appearance,
+                    onClick = {
+                        uriHandler.openUriOrShowToast(
+                            uri = PINGOGRAM_GITHUB_URL,
+                            context = context,
+                        )
+                    },
+                    isFirstItem = true,
+                    isLastItem = true,
+                )
+            }
             ListSectionTitle(text = stringResource(id = R.string.donate))
             Column(
                 verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
@@ -213,6 +231,7 @@ private fun AboutPreferencesScreenContent(
     }
 }
 
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun AboutApp(
     appVersion: String,
@@ -235,7 +254,7 @@ fun AboutApp(
             repeatMode = RepeatMode.Reverse,
         ),
     )
-    val cornerRadius = 24.dp
+    val cornerRadius = 28.dp
 
     Column(
         modifier = modifier
@@ -288,7 +307,7 @@ fun AboutApp(
             Column {
                 Text(
                     text = stringResource(id = R.string.app_name),
-                    fontSize = 22.sp,
+                    style = MaterialTheme.typography.headlineSmallEmphasized,
                     color = MaterialTheme.colorScheme.onSurface,
                 )
 
@@ -323,10 +342,10 @@ fun AboutApp(
                 colors = ButtonDefaults.buttonColors(
                     contentColor = MaterialTheme.colorScheme.onPrimary,
                     disabledContentColor = MaterialTheme.colorScheme.onPrimary.copy(alpha = .12f),
-                    containerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.8f),
+                    containerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.88f),
                     disabledContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = .12f),
                 ),
-                shape = RoundedCornerShape(8.dp),
+                shape = CircleShape,
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(52.dp)
@@ -337,10 +356,10 @@ fun AboutApp(
                 colors = ButtonDefaults.buttonColors(
                     contentColor = MaterialTheme.colorScheme.onTertiary,
                     disabledContentColor = MaterialTheme.colorScheme.onTertiary.copy(alpha = .12f),
-                    containerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.8f),
+                    containerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.88f),
                     disabledContainerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = .12f),
                 ),
-                shape = RoundedCornerShape(8.dp),
+                shape = CircleShape,
                 modifier = Modifier
                     .fillMaxWidth()
                     .weight(weight = 1f)
