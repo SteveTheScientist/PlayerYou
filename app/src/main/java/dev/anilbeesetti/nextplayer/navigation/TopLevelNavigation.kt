@@ -587,11 +587,7 @@ private fun ExpressiveTopLevelFab(
  * end, shifting the pill toward the start only by the deficit on narrower screens.
  */
 @Composable
-private fun PillAndButton(
-    gap: Dp,
-    buttonWidth: Dp,
-    content: @Composable () -> Unit,
-) {
+private fun PillAndButton(gap: Dp, buttonWidth: Dp, content: @Composable () -> Unit) {
     Layout(content = content) { measurables, constraints ->
         val loose = constraints.copy(
             minWidth = 0,
@@ -787,29 +783,26 @@ private fun Modifier.revealHorizontally(fraction: () -> Float): Modifier =
         }
     }
 
-private fun Modifier.tabIndicator(
-    color: Color,
-    width: () -> Float,
-    alpha: () -> Float,
-): Modifier = drawBehind {
-    val pillWidth = size.width * width().coerceAtLeast(0f)
-    drawRoundRect(
-        color = color,
-        topLeft = Offset(
-            x = (size.width - pillWidth) / 2f,
-            y = 0f,
-        ),
-        size = Size(
-            width = pillWidth,
-            height = size.height,
-        ),
-        cornerRadius = CornerRadius(
-            x = size.height / 2f,
-            y = size.height / 2f,
-        ),
-        alpha = alpha().coerceIn(0f..1f),
-    )
-}
+private fun Modifier.tabIndicator(color: Color, width: () -> Float, alpha: () -> Float): Modifier =
+    drawBehind {
+        val pillWidth = size.width * width().coerceAtLeast(0f)
+        drawRoundRect(
+            color = color,
+            topLeft = Offset(
+                x = (size.width - pillWidth) / 2f,
+                y = 0f,
+            ),
+            size = Size(
+                width = pillWidth,
+                height = size.height,
+            ),
+            cornerRadius = CornerRadius(
+                x = size.height / 2f,
+                y = size.height / 2f,
+            ),
+            alpha = alpha().coerceIn(0f..1f),
+        )
+    }
 
 private object NavigationLabelWidths {
     data class Key(
@@ -823,22 +816,13 @@ private object NavigationLabelWidths {
 
     private val widths = ConcurrentHashMap<Key, Int>()
 
-    fun widthPx(
-        key: Key,
-        measurer: () -> TextMeasurer,
-    ): Int = widths[key] ?: measure(
+    fun widthPx(key: Key, measurer: () -> TextMeasurer): Int = widths[key] ?: measure(
         key,
         measurer(),
     ).also { widths[key] = it }
 
-    private fun measure(
-        key: Key,
-        measurer: TextMeasurer,
-    ): Int {
-        fun width(
-            label: String,
-            style: TextStyle,
-        ): Int = measurer.measure(
+    private fun measure(key: Key, measurer: TextMeasurer): Int {
+        fun width(label: String, style: TextStyle): Int = measurer.measure(
             text = label,
             style = style,
             maxLines = 1,
@@ -877,10 +861,7 @@ private object NavigationLabelWidths {
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
-private fun labelsFit(
-    destinations: List<TopLevelDestination>,
-    maxWidth: Dp,
-): Boolean {
+private fun labelsFit(destinations: List<TopLevelDestination>, maxWidth: Dp): Boolean {
     val typography = MaterialTheme.typography
     val density = LocalDensity.current
     val layoutDirection = LocalLayoutDirection.current
