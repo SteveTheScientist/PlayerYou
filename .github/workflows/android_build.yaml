@@ -29,14 +29,48 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
         with:
           validate-wrappers: true
-          gradle-home-cache-cleanup: true
+          cache-cleanup: on-success
+
+      - name: Cache Robolectric runtime artifacts
+        uses: actions/cache@v5
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: robolectric-m2-${{ runner.os }}-${{ hashFiles('gradle/libs.versions.toml', '**/robolectric.properties') }}
+          restore-keys: |
+            robolectric-m2-${{ runner.os }}-
+
+      - name: Select Robolectric Maven repository
+        run: |
+          GCS_MIRROR="https://maven-central.storage-download.googleapis.com/maven2"
+          VERSIONS=(
+            "7.0.0_r1-robolectric-r1-i7"
+            "9-robolectric-4913185-2-i7"
+            "10-robolectric-5803371-i7"
+            "11-robolectric-6757853-i7"
+            "14-robolectric-10818077-i7"
+            "15-robolectric-13954326-i7"
+            "16-robolectric-13921718-i7"
+          )
+          USE_GCS=true
+          for ver in "${VERSIONS[@]}"; do
+            if ! curl -fsL --range 0-0 -o /dev/null --retry 3 \
+              "$GCS_MIRROR/org/robolectric/android-all-instrumented/$ver/android-all-instrumented-$ver.jar"; then
+              USE_GCS=false
+              break
+            fi
+          done
+          if [ "$USE_GCS" = true ]; then
+            echo "ROBOLECTRIC_REPO_URL=$GCS_MIRROR" >> "$GITHUB_ENV"
+          else
+            echo "ROBOLECTRIC_REPO_URL=https://repo1.maven.org/maven2" >> "$GITHUB_ENV"
+          fi
 
       - name: Build Project with gradle
         run: ./gradlew assembleDebug --max-workers=2 --stacktrace
 
       - name: Run Local Tests
         env:
-          JAVA_TOOL_OPTIONS: -Drobolectric.dependency.repo.url=https://repo.maven.apache.org/maven2
+          JAVA_TOOL_OPTIONS: -Drobolectric.dependency.repo.url=${{ env.ROBOLECTRIC_REPO_URL }}
         run: ./gradlew test --max-workers=2 --stacktrace
 
       - name: Lint Checks
@@ -97,7 +131,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
         with:
           validate-wrappers: true
-          gradle-home-cache-cleanup: true
+          cache-cleanup: on-success
 
       - name: Enable KVM
         run: |
